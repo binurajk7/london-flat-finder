@@ -267,9 +267,11 @@ def evaluate(p, d, stations, today):
     pfl = pf.lower()
     parking_note = None
     if pf and pfl not in ("ask agent", "no", "none", "no parking", "on street", "permit", "on-street") \
-            and "permit" not in pfl and "zone" not in pfl:
+            and not any(w in pfl for w in ("permit", "zone", "disabled", "on street", "on-street")):
         parking, parking_note = True, pf
-    m = PARKING_RE.search(text)
+    m = next((m for m in PARKING_RE.finditer(text)
+              if not re.search(r"(on[- ]street|permit|disabled|visitor)\W*\w*\W*$", text[max(0, m.start() - 30):m.start()], re.I)),
+             None)
     if not parking and m and not NO_PARKING_RE.search(text):
         parking = True
         s = max(0, m.start() - 40)
@@ -394,6 +396,7 @@ def main():
             reasons[why] = reasons.get(why, 0) + 1
         if n % 50 == 0:
             log(f"  details {n}/{len(candidates)}")
+            CACHE_FILE.write_text(json.dumps(detail_cache, ensure_ascii=False))  # survive a timeout
     log(f"kept {len(listings)}; rejected: {reasons}")
 
     # listings that disappeared: keep as "gone" for a few days (skip if a search failed)
