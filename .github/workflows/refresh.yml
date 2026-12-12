@@ -1,0 +1,54 @@
+name: Daily refresh
+
+on:
+  schedule:
+    - cron: "0 7 * * *"   # 07:00 UTC = 07:00 UK in winter (08:00 in summer)
+  workflow_dispatch:       # "Run workflow" button for a manual refresh
+  push:
+    branches: [main]
+    paths-ignore: ["data/listings.json", "data/detail_cache.json"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Scrape listings
+        if: github.event_name != 'push'
+        run: python scraper/run.py
+
+      - name: Commit data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "flat-finder-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Refresh listings $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4

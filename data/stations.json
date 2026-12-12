@@ -1,0 +1,1598 @@
+[
+ {
+  "name": "Borough",
+  "tfl_id": "940GZZLUBOR",
+  "lat": 51.501199,
+  "lon": -0.09337,
+  "train_min": 2,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "1193",
+  "rightmove_name": "Borough Station"
+ },
+ {
+  "name": "London Cannon Street",
+  "tfl_id": "910GCANONST",
+  "lat": 51.511382,
+  "lon": -0.090293,
+  "train_min": 3,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "1745",
+  "rightmove_name": "Cannon Street Station"
+ },
+ {
+  "name": "Bank",
+  "tfl_id": "940GZZLUBNK",
+  "lat": 51.513356,
+  "lon": -0.088899,
+  "train_min": 2,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "551",
+  "rightmove_name": "Bank Station"
+ },
+ {
+  "name": "Southwark",
+  "tfl_id": "940GZZLUSWK",
+  "lat": 51.50427,
+  "lon": -0.105331,
+  "train_min": 2,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "8498",
+  "rightmove_name": "Southwark Station"
+ },
+ {
+  "name": "London Blackfriars",
+  "tfl_id": "910GBLFR",
+  "lat": 51.51181,
+  "lon": -0.103332,
+  "train_min": 5,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "1040",
+  "rightmove_name": "Blackfriars Station"
+ },
+ {
+  "name": "Moorgate",
+  "tfl_id": "940GZZLUMGT",
+  "lat": 51.518176,
+  "lon": -0.088322,
+  "train_min": 4,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "6332",
+  "rightmove_name": "Moorgate Station"
+ },
+ {
+  "name": "City Thameslink",
+  "tfl_id": "910GCTMSLNK",
+  "lat": 51.513936,
+  "lon": -0.10359,
+  "train_min": 8,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "2138",
+  "rightmove_name": "City Thameslink Station"
+ },
+ {
+  "name": "Elephant & Castle",
+  "tfl_id": "940GZZLUEAC",
+  "lat": 51.494536,
+  "lon": -0.100606,
+  "train_min": 4,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "3197",
+  "rightmove_name": "Elephant & Castle Station"
+ },
+ {
+  "name": "London Waterloo East",
+  "tfl_id": "910GWLOE",
+  "lat": 51.504076,
+  "lon": -0.108898,
+  "train_min": 5,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "9671",
+  "rightmove_name": "Waterloo East Station"
+ },
+ {
+  "name": "Bermondsey",
+  "tfl_id": "940GZZLUBMY",
+  "lat": 51.49775,
+  "lon": -0.063993,
+  "train_min": 3,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "869",
+  "rightmove_name": "Bermondsey Station"
+ },
+ {
+  "name": "Waterloo",
+  "tfl_id": "940GZZLUWLO",
+  "lat": 51.503299,
+  "lon": -0.11478,
+  "train_min": 3,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "9662",
+  "rightmove_name": "Waterloo Station"
+ },
+ {
+  "name": "Farringdon",
+  "tfl_id": "910GFRNDNLT",
+  "lat": 51.520167,
+  "lon": -0.105205,
+  "train_min": 10,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "3431",
+  "rightmove_name": "Farringdon Station"
+ },
+ {
+  "name": "Old Street",
+  "tfl_id": "940GZZLUODS",
+  "lat": 51.525864,
+  "lon": -0.08777,
+  "train_min": 6,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "6881",
+  "rightmove_name": "Old Street Station"
+ },
+ {
+  "name": "Kennington",
+  "tfl_id": "940GZZLUKNG",
+  "lat": 51.488337,
+  "lon": -0.105963,
+  "train_min": 6,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "5036",
+  "rightmove_name": "Kennington Station"
+ },
+ {
+  "name": "London Charing Cross",
+  "tfl_id": "910GCHRX",
+  "lat": 51.508027,
+  "lon": -0.124802,
+  "train_min": 9,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "1940",
+  "rightmove_name": "Charing Cross Station"
+ },
+ {
+  "name": "Canada Water",
+  "tfl_id": "940GZZLUCWR",
+  "lat": 51.497931,
+  "lon": -0.049405,
+  "train_min": 4,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "1721",
+  "rightmove_name": "Canada Water Station"
+ },
+ {
+  "name": "Westminster",
+  "tfl_id": "940GZZLUWSM",
+  "lat": 51.50132,
+  "lon": -0.124861,
+  "train_min": 5,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "9953",
+  "rightmove_name": "Westminster Station"
+ },
+ {
+  "name": "Charing Cross",
+  "tfl_id": "940GZZLUCHX",
+  "lat": 51.50741,
+  "lon": -0.127277,
+  "train_min": 9,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "1940",
+  "rightmove_name": "Charing Cross Station"
+ },
+ {
+  "name": "South Bermondsey",
+  "tfl_id": "910GSBRMNDS",
+  "lat": 51.488136,
+  "lon": -0.054678,
+  "train_min": 5,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "8378",
+  "rightmove_name": "South Bermondsey Station"
+ },
+ {
+  "name": "Oval",
+  "tfl_id": "940GZZLUOVL",
+  "lat": 51.48185,
+  "lon": -0.112439,
+  "train_min": 9,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "6938",
+  "rightmove_name": "Oval Station"
+ },
+ {
+  "name": "Angel",
+  "tfl_id": "940GZZLUAGL",
+  "lat": 51.531788,
+  "lon": -0.105919,
+  "train_min": 9,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "245",
+  "rightmove_name": "Angel Station"
+ },
+ {
+  "name": "King's Cross St. Pancras",
+  "tfl_id": "940GZZLUKSX",
+  "lat": 51.530663,
+  "lon": -0.123194,
+  "train_min": 11,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "5165",
+  "rightmove_name": "King's Cross St. Pancras Station"
+ },
+ {
+  "name": "London King's Cross",
+  "tfl_id": "910GKNGX",
+  "lat": 51.530883,
+  "lon": -0.122926,
+  "train_min": 11,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "5168",
+  "rightmove_name": "Kings Cross Thameslink Station"
+ },
+ {
+  "name": "Green Park",
+  "tfl_id": "940GZZLUGPK",
+  "lat": 51.506947,
+  "lon": -0.142787,
+  "train_min": 8,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "3971",
+  "rightmove_name": "Green Park Station"
+ },
+ {
+  "name": "Queens Road Peckham",
+  "tfl_id": "910GPCKHMQD",
+  "lat": 51.473566,
+  "lon": -0.057313,
+  "train_min": 9,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "7517",
+  "rightmove_name": "Queens Road Peckham Station"
+ },
+ {
+  "name": "Euston",
+  "tfl_id": "940GZZLUEUS",
+  "lat": 51.528055,
+  "lon": -0.132182,
+  "train_min": 13,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "3311",
+  "rightmove_name": "Euston Station"
+ },
+ {
+  "name": "Peckham Rye",
+  "tfl_id": "910GPCKHMRY",
+  "lat": 51.470034,
+  "lon": -0.069414,
+  "train_min": 11,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "7070",
+  "rightmove_name": "Peckham Rye Station"
+ },
+ {
+  "name": "London St Pancras International",
+  "tfl_id": "910GSTPADOM",
+  "lat": 51.532514,
+  "lon": -0.126463,
+  "train_min": 14,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "5165",
+  "rightmove_name": "King's Cross St. Pancras Station"
+ },
+ {
+  "name": "London St Pancras International LL",
+  "tfl_id": "910GSTPXBOX",
+  "lat": 51.532168,
+  "lon": -0.127343,
+  "train_min": 14,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "5165",
+  "rightmove_name": "King's Cross St. Pancras Station"
+ },
+ {
+  "name": "London St Pancras International",
+  "tfl_id": "910GSTPX",
+  "lat": 51.53239,
+  "lon": -0.127189,
+  "train_min": 14,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "5165",
+  "rightmove_name": "King's Cross St. Pancras Station"
+ },
+ {
+  "name": "Stockwell",
+  "tfl_id": "940GZZLUSKW",
+  "lat": 51.472184,
+  "lon": -0.122644,
+  "train_min": 11,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "8759",
+  "rightmove_name": "Stockwell Station"
+ },
+ {
+  "name": "Bond Street",
+  "tfl_id": "940GZZLUBND",
+  "lat": 51.514304,
+  "lon": -0.149723,
+  "train_min": 9,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "1166",
+  "rightmove_name": "Bond Street Station"
+ },
+ {
+  "name": "New Cross Gate",
+  "tfl_id": "910GNEWXGTE",
+  "lat": 51.475128,
+  "lon": -0.040399,
+  "train_min": 10,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "6542",
+  "rightmove_name": "New Cross Gate Station"
+ },
+ {
+  "name": "Canary Wharf",
+  "tfl_id": "940GZZLUCYF",
+  "lat": 51.503488,
+  "lon": -0.018246,
+  "train_min": 7,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "1724",
+  "rightmove_name": "Canary Wharf Station"
+ },
+ {
+  "name": "East Dulwich",
+  "tfl_id": "910GEDULWCH",
+  "lat": 51.461494,
+  "lon": -0.080572,
+  "train_min": 15,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "3065",
+  "rightmove_name": "East Dulwich Station"
+ },
+ {
+  "name": "New Cross ELL",
+  "tfl_id": "910GNWCRELL",
+  "lat": 51.476344,
+  "lon": -0.032441,
+  "train_min": 6,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "6536",
+  "rightmove_name": "New Cross Station"
+ },
+ {
+  "name": "Deptford",
+  "tfl_id": "910GDEPTFD",
+  "lat": 51.478848,
+  "lon": -0.02627,
+  "train_min": 7,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "2723",
+  "rightmove_name": "Deptford Station"
+ },
+ {
+  "name": "Baker Street",
+  "tfl_id": "940GZZLUBST",
+  "lat": 51.522883,
+  "lon": -0.15713,
+  "train_min": 12,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "488",
+  "rightmove_name": "Baker Street Station"
+ },
+ {
+  "name": "Clapham North",
+  "tfl_id": "940GZZLUCPN",
+  "lat": 51.465135,
+  "lon": -0.130016,
+  "train_min": 13,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "2159",
+  "rightmove_name": "Clapham North Station"
+ },
+ {
+  "name": "Camden Town",
+  "tfl_id": "940GZZLUCTN",
+  "lat": 51.539292,
+  "lon": -0.14274,
+  "train_min": 16,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "1712",
+  "rightmove_name": "Camden Town Station"
+ },
+ {
+  "name": "Brockley",
+  "tfl_id": "910GBROCKLY",
+  "lat": 51.464649,
+  "lon": -0.037537,
+  "train_min": 14,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "1424",
+  "rightmove_name": "Brockley Station"
+ },
+ {
+  "name": "North Dulwich",
+  "tfl_id": "910GNDULWCH",
+  "lat": 51.45451,
+  "lon": -0.087917,
+  "train_min": 17,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "6713",
+  "rightmove_name": "North Dulwich Station"
+ },
+ {
+  "name": "Greenwich",
+  "tfl_id": "910GGNWH",
+  "lat": 51.478135,
+  "lon": -0.01334,
+  "train_min": 9,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "4001",
+  "rightmove_name": "Greenwich Station"
+ },
+ {
+  "name": "St Johns",
+  "tfl_id": "910GSTJOHNS",
+  "lat": 51.469391,
+  "lon": -0.022719,
+  "train_min": 8,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "8624",
+  "rightmove_name": "St. John's Station"
+ },
+ {
+  "name": "Clapham Common",
+  "tfl_id": "940GZZLUCPC",
+  "lat": 51.461742,
+  "lon": -0.138317,
+  "train_min": 15,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "2150",
+  "rightmove_name": "Clapham Common Station"
+ },
+ {
+  "name": "Kentish Town",
+  "tfl_id": "940GZZLUKSH",
+  "lat": 51.550312,
+  "lon": -0.140733,
+  "train_min": 20,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "5069",
+  "rightmove_name": "Kentish Town Station"
+ },
+ {
+  "name": "Kentish Town",
+  "tfl_id": "910GKNTSHTN",
+  "lat": 51.550495,
+  "lon": -0.140365,
+  "train_min": 20,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "5069",
+  "rightmove_name": "Kentish Town Station"
+ },
+ {
+  "name": "North Greenwich",
+  "tfl_id": "940GZZLUNGW",
+  "lat": 51.50047,
+  "lon": 0.004287,
+  "train_min": 9,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "6719",
+  "rightmove_name": "North Greenwich Station"
+ },
+ {
+  "name": "Chalk Farm",
+  "tfl_id": "940GZZLUCFM",
+  "lat": 51.544118,
+  "lon": -0.153388,
+  "train_min": 18,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "1913",
+  "rightmove_name": "Chalk Farm Station"
+ },
+ {
+  "name": "Canning Town",
+  "tfl_id": "940GZZLUCGT",
+  "lat": 51.513584,
+  "lon": 0.008322,
+  "train_min": 12,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "1733",
+  "rightmove_name": "Canning Town Station"
+ },
+ {
+  "name": "Lewisham",
+  "tfl_id": "910GLEWISHM",
+  "lat": 51.465692,
+  "lon": -0.014024,
+  "train_min": 10,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "5525",
+  "rightmove_name": "Lewisham Station"
+ },
+ {
+  "name": "Maze Hill",
+  "tfl_id": "910GMAZEH",
+  "lat": 51.482625,
+  "lon": 0.002914,
+  "train_min": 13,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "6122",
+  "rightmove_name": "Maze Hill Station"
+ },
+ {
+  "name": "Finsbury Park",
+  "tfl_id": "910GFNPK",
+  "lat": 51.564302,
+  "lon": -0.106285,
+  "train_min": 21,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "3515",
+  "rightmove_name": "Finsbury Park Station"
+ },
+ {
+  "name": "Honor Oak Park",
+  "tfl_id": "910GHONROPK",
+  "lat": 51.449989,
+  "lon": -0.045505,
+  "train_min": 16,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "4706",
+  "rightmove_name": "Honor Oak Park Station"
+ },
+ {
+  "name": "Tufnell Park",
+  "tfl_id": "940GZZLUTFP",
+  "lat": 51.556822,
+  "lon": -0.138433,
+  "train_min": 21,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "9338",
+  "rightmove_name": "Tufnell Park Station"
+ },
+ {
+  "name": "West Ham",
+  "tfl_id": "940GZZLUWHM",
+  "lat": 51.528136,
+  "lon": 0.005055,
+  "train_min": 14,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "9842",
+  "rightmove_name": "West Ham Station"
+ },
+ {
+  "name": "St. John's Wood",
+  "tfl_id": "940GZZLUSJW",
+  "lat": 51.534521,
+  "lon": -0.173948,
+  "train_min": 15,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "8627",
+  "rightmove_name": "St. John's Wood Station"
+ },
+ {
+  "name": "Stratford",
+  "tfl_id": "940GZZLUSTD",
+  "lat": 51.541806,
+  "lon": -0.003458,
+  "train_min": 17,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "8813",
+  "rightmove_name": "Stratford Station"
+ },
+ {
+  "name": "Ladywell",
+  "tfl_id": "910GLDYW",
+  "lat": 51.456244,
+  "lon": -0.019041,
+  "train_min": 12,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "5318",
+  "rightmove_name": "Ladywell Station"
+ },
+ {
+  "name": "Clapham South",
+  "tfl_id": "940GZZLUCPS",
+  "lat": 51.452654,
+  "lon": -0.147582,
+  "train_min": 17,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "2162",
+  "rightmove_name": "Clapham South Station"
+ },
+ {
+  "name": "Tulse Hill",
+  "tfl_id": "910GTULSEH",
+  "lat": 51.439861,
+  "lon": -0.105077,
+  "train_min": 21,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "9344",
+  "rightmove_name": "Tulse Hill Station"
+ },
+ {
+  "name": "Belsize Park",
+  "tfl_id": "940GZZLUBZP",
+  "lat": 51.550529,
+  "lon": -0.164783,
+  "train_min": 20,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "824",
+  "rightmove_name": "Belsize Park Station"
+ },
+ {
+  "name": "Swiss Cottage",
+  "tfl_id": "940GZZLUSWC",
+  "lat": 51.543681,
+  "lon": -0.174894,
+  "train_min": 17,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "8981",
+  "rightmove_name": "Swiss Cottage Station"
+ },
+ {
+  "name": "Archway",
+  "tfl_id": "940GZZLUACY",
+  "lat": 51.565478,
+  "lon": -0.134819,
+  "train_min": 23,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "287",
+  "rightmove_name": "Archway Station"
+ },
+ {
+  "name": "Westcombe Park",
+  "tfl_id": "910GWCOMBEP",
+  "lat": 51.484203,
+  "lon": 0.018395,
+  "train_min": 15,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "9926",
+  "rightmove_name": "Westcombe Park Station"
+ },
+ {
+  "name": "Forest Hill",
+  "tfl_id": "910GFORESTH",
+  "lat": 51.43928,
+  "lon": -0.053157,
+  "train_min": 19,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "3581",
+  "rightmove_name": "Forest Hill Station"
+ },
+ {
+  "name": "Blackheath",
+  "tfl_id": "910GBLKHTH",
+  "lat": 51.465796,
+  "lon": 0.008872,
+  "train_min": 14,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "1049",
+  "rightmove_name": "Blackheath Station"
+ },
+ {
+  "name": "Finchley Road",
+  "tfl_id": "940GZZLUFYR",
+  "lat": 51.546825,
+  "lon": -0.179845,
+  "train_min": 18,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "3509",
+  "rightmove_name": "Finchley Road Station"
+ },
+ {
+  "name": "Catford Bridge",
+  "tfl_id": "910GCATFBDG",
+  "lat": 51.444741,
+  "lon": -0.024791,
+  "train_min": 15,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "1877",
+  "rightmove_name": "Catford Bridge Station"
+ },
+ {
+  "name": "West Norwood",
+  "tfl_id": "910GWNORWOD",
+  "lat": 51.431748,
+  "lon": -0.10383,
+  "train_min": 25,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "9884",
+  "rightmove_name": "West Norwood Station"
+ },
+ {
+  "name": "Balham",
+  "tfl_id": "940GZZLUBLM",
+  "lat": 51.443288,
+  "lon": -0.152997,
+  "train_min": 18,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "506",
+  "rightmove_name": "Balham Station"
+ },
+ {
+  "name": "Hither Green",
+  "tfl_id": "910GHTHRGRN",
+  "lat": 51.452025,
+  "lon": -0.000944,
+  "train_min": 13,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "4649",
+  "rightmove_name": "Hither Green Station"
+ },
+ {
+  "name": "Charlton",
+  "tfl_id": "910GCRLN",
+  "lat": 51.486813,
+  "lon": 0.031258,
+  "train_min": 17,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "1955",
+  "rightmove_name": "Charlton Station"
+ },
+ {
+  "name": "Hampstead",
+  "tfl_id": "940GZZLUHTD",
+  "lat": 51.556239,
+  "lon": -0.177464,
+  "train_min": 22,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "4187",
+  "rightmove_name": "Hampstead Station"
+ },
+ {
+  "name": "West Hampstead",
+  "tfl_id": "940GZZLUWHP",
+  "lat": 51.546638,
+  "lon": -0.191059,
+  "train_min": 19,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "9848",
+  "rightmove_name": "West Hampstead Station"
+ },
+ {
+  "name": "Sydenham",
+  "tfl_id": "910GSYDENHM",
+  "lat": 51.427248,
+  "lon": -0.054244,
+  "train_min": 21,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "8984",
+  "rightmove_name": "Sydenham Station"
+ },
+ {
+  "name": "Gipsy Hill",
+  "tfl_id": "910GGIPSYH",
+  "lat": 51.424453,
+  "lon": -0.083836,
+  "train_min": 30,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "3764",
+  "rightmove_name": "Gipsy Hill Station"
+ },
+ {
+  "name": "Highgate",
+  "tfl_id": "940GZZLUHGT",
+  "lat": 51.577532,
+  "lon": -0.145857,
+  "train_min": 26,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "4595",
+  "rightmove_name": "Highgate Station"
+ },
+ {
+  "name": "Kidbrooke",
+  "tfl_id": "910GKIDBROK",
+  "lat": 51.462121,
+  "lon": 0.027498,
+  "train_min": 18,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "5105",
+  "rightmove_name": "Kidbrooke Station"
+ },
+ {
+  "name": "Tooting Bec",
+  "tfl_id": "940GZZLUTBC",
+  "lat": 51.435678,
+  "lon": -0.159736,
+  "train_min": 20,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "9248",
+  "rightmove_name": "Tooting Bec Station"
+ },
+ {
+  "name": "Lee",
+  "tfl_id": "910GLEEE",
+  "lat": 51.449755,
+  "lon": 0.013493,
+  "train_min": 17,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "5459",
+  "rightmove_name": "Lee Station"
+ },
+ {
+  "name": "Streatham",
+  "tfl_id": "910GSTRETHM",
+  "lat": 51.425808,
+  "lon": -0.13155,
+  "train_min": 25,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "8834",
+  "rightmove_name": "Streatham Station"
+ },
+ {
+  "name": "Kilburn",
+  "tfl_id": "940GZZLUKBN",
+  "lat": 51.547183,
+  "lon": -0.204248,
+  "train_min": 22,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "5120",
+  "rightmove_name": "Kilburn Station"
+ },
+ {
+  "name": "Lower Sydenham",
+  "tfl_id": "910GLSYDNHM",
+  "lat": 51.424831,
+  "lon": -0.033345,
+  "train_min": 18,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "5879",
+  "rightmove_name": "Lower Sydenham Station"
+ },
+ {
+  "name": "Crystal Palace",
+  "tfl_id": "910GCRYSTLP",
+  "lat": 51.418109,
+  "lon": -0.07261,
+  "train_min": 26,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "2507",
+  "rightmove_name": "Crystal Palace Station"
+ },
+ {
+  "name": "Woolwich Dockyard",
+  "tfl_id": "910GWOLWCDY",
+  "lat": 51.491127,
+  "lon": 0.054642,
+  "train_min": 21,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "10289",
+  "rightmove_name": "Woolwich Dockyard Station"
+ },
+ {
+  "name": "Penge West",
+  "tfl_id": "910GPENEW",
+  "lat": 51.417555,
+  "lon": -0.06084,
+  "train_min": 21,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "7106",
+  "rightmove_name": "Penge West Station"
+ },
+ {
+  "name": "Tooting Broadway",
+  "tfl_id": "940GZZLUTBY",
+  "lat": 51.42763,
+  "lon": -0.168374,
+  "train_min": 22,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "9251",
+  "rightmove_name": "Tooting Broadway Station"
+ },
+ {
+  "name": "Anerley",
+  "tfl_id": "910GANERLEY",
+  "lat": 51.412153,
+  "lon": -0.065886,
+  "train_min": 23,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "242",
+  "rightmove_name": "Anerley Station"
+ },
+ {
+  "name": "New Beckenham",
+  "tfl_id": "910GNBCKNHM",
+  "lat": 51.41677,
+  "lon": -0.035273,
+  "train_min": 21,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "6527",
+  "rightmove_name": "New Beckenham Station"
+ },
+ {
+  "name": "Golders Green",
+  "tfl_id": "940GZZLUGGN",
+  "lat": 51.572259,
+  "lon": -0.194039,
+  "train_min": 25,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "3845",
+  "rightmove_name": "Golders Green Station"
+ },
+ {
+  "name": "Willesden Green",
+  "tfl_id": "940GZZLUWIG",
+  "lat": 51.549146,
+  "lon": -0.221537,
+  "train_min": 24,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "10100",
+  "rightmove_name": "Willesden Green Station"
+ },
+ {
+  "name": "East Finchley",
+  "tfl_id": "940GZZLUEFY",
+  "lat": 51.587131,
+  "lon": -0.165012,
+  "train_min": 28,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "3071",
+  "rightmove_name": "East Finchley Station"
+ },
+ {
+  "name": "Woolwich Arsenal",
+  "tfl_id": "910GWOLWCHA",
+  "lat": 51.489909,
+  "lon": 0.069194,
+  "train_min": 23,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "10286",
+  "rightmove_name": "Woolwich Arsenal Station"
+ },
+ {
+  "name": "Eltham",
+  "tfl_id": "910GELTHAM",
+  "lat": 51.455644,
+  "lon": 0.052472,
+  "train_min": 22,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "3239",
+  "rightmove_name": "Eltham Station"
+ },
+ {
+  "name": "Grove Park",
+  "tfl_id": "910GGRVPK",
+  "lat": 51.430863,
+  "lon": 0.021726,
+  "train_min": 18,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "4031",
+  "rightmove_name": "Grove Park Station"
+ },
+ {
+  "name": "Clock House",
+  "tfl_id": "910GCLOCKHS",
+  "lat": 51.408586,
+  "lon": -0.040657,
+  "train_min": 24,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "2204",
+  "rightmove_name": "Clock House Station"
+ },
+ {
+  "name": "Colliers Wood",
+  "tfl_id": "940GZZLUCSD",
+  "lat": 51.41816,
+  "lon": -0.178086,
+  "train_min": 24,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "2255",
+  "rightmove_name": "Colliers Wood Station"
+ },
+ {
+  "name": "Dollis Hill",
+  "tfl_id": "940GZZLUDOH",
+  "lat": 51.551955,
+  "lon": -0.239068,
+  "train_min": 26,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "2819",
+  "rightmove_name": "Dollis Hill Station"
+ },
+ {
+  "name": "Brent Cross",
+  "tfl_id": "940GZZLUBTX",
+  "lat": 51.57665,
+  "lon": -0.213622,
+  "train_min": 29,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "1325",
+  "rightmove_name": "Brent Cross Station"
+ },
+ {
+  "name": "Mottingham",
+  "tfl_id": "910GMOTNGHM",
+  "lat": 51.440218,
+  "lon": 0.050054,
+  "train_min": 21,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "6425",
+  "rightmove_name": "Mottingham Station"
+ },
+ {
+  "name": "Brent Cross West Station",
+  "tfl_id": "910GBRENTX",
+  "lat": 51.568429,
+  "lon": -0.225488,
+  "train_min": 29,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "18490",
+  "rightmove_name": "Brent Cross West Station"
+ },
+ {
+  "name": "Plumstead",
+  "tfl_id": "910GPLMS",
+  "lat": 51.489795,
+  "lon": 0.084257,
+  "train_min": 25,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "7268",
+  "rightmove_name": "Plumstead Station"
+ },
+ {
+  "name": "Norwood Junction",
+  "tfl_id": "910GNORWDJ",
+  "lat": 51.397019,
+  "lon": -0.075221,
+  "train_min": 12,
+  "lines": [
+   "southern",
+   "thameslink"
+  ],
+  "rightmove_id": "6815",
+  "rightmove_name": "Norwood Junction Station"
+ },
+ {
+  "name": "Elmers End",
+  "tfl_id": "910GELMERSE",
+  "lat": 51.398492,
+  "lon": -0.04957,
+  "train_min": 26,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "3215",
+  "rightmove_name": "Elmers End Station"
+ },
+ {
+  "name": "South Wimbledon",
+  "tfl_id": "940GZZLUSWN",
+  "lat": 51.415309,
+  "lon": -0.192005,
+  "train_min": 26,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "8453",
+  "rightmove_name": "South Wimbledon Station"
+ },
+ {
+  "name": "Neasden",
+  "tfl_id": "940GZZLUNDN",
+  "lat": 51.553986,
+  "lon": -0.249837,
+  "train_min": 28,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "6488",
+  "rightmove_name": "Neasden Station"
+ },
+ {
+  "name": "Falconwood",
+  "tfl_id": "910GFALCNWD",
+  "lat": 51.459154,
+  "lon": 0.079305,
+  "train_min": 25,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "3383",
+  "rightmove_name": "Falconwood Station"
+ },
+ {
+  "name": "New Eltham",
+  "tfl_id": "910GNWELTHM",
+  "lat": 51.43806,
+  "lon": 0.070533,
+  "train_min": 23,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "6551",
+  "rightmove_name": "New Eltham Station"
+ },
+ {
+  "name": "Elmstead Woods",
+  "tfl_id": "910GELMW",
+  "lat": 51.417118,
+  "lon": 0.044274,
+  "train_min": 22,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "3221",
+  "rightmove_name": "Elmstead Woods Station"
+ },
+ {
+  "name": "Eden Park",
+  "tfl_id": "910GEDPK",
+  "lat": 51.390091,
+  "lon": -0.026355,
+  "train_min": 30,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "3152",
+  "rightmove_name": "Eden Park Station"
+ },
+ {
+  "name": "Morden",
+  "tfl_id": "940GZZLUMDN",
+  "lat": 51.402142,
+  "lon": -0.194839,
+  "train_min": 28,
+  "lines": [
+   "northern"
+  ],
+  "rightmove_id": "6353",
+  "rightmove_name": "Morden Station"
+ },
+ {
+  "name": "Welling",
+  "tfl_id": "910GWELLING",
+  "lat": 51.464798,
+  "lon": 0.10169,
+  "train_min": 28,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "9740",
+  "rightmove_name": "Welling Station"
+ },
+ {
+  "name": "West Croydon",
+  "tfl_id": "910GWCROYDN",
+  "lat": 51.378428,
+  "lon": -0.102585,
+  "train_min": 19,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "9818",
+  "rightmove_name": "West Croydon Station"
+ },
+ {
+  "name": "East Croydon",
+  "tfl_id": "910GECROYDN",
+  "lat": 51.375454,
+  "lon": -0.09278,
+  "train_min": 15,
+  "lines": [
+   "southern",
+   "thameslink"
+  ],
+  "rightmove_id": "3056",
+  "rightmove_name": "East Croydon Station"
+ },
+ {
+  "name": "Abbey Wood (London)",
+  "tfl_id": "910GABWD",
+  "lat": 51.491062,
+  "lon": 0.121394,
+  "train_min": 29,
+  "lines": [
+   "southeastern",
+   "thameslink"
+  ],
+  "rightmove_id": "2",
+  "rightmove_name": "Abbey Wood Station"
+ },
+ {
+  "name": "Wembley Park",
+  "tfl_id": "940GZZLUWYP",
+  "lat": 51.563198,
+  "lon": -0.279262,
+  "train_min": 30,
+  "lines": [
+   "jubilee"
+  ],
+  "rightmove_id": "9782",
+  "rightmove_name": "Wembley Park Station"
+ },
+ {
+  "name": "Chislehurst",
+  "tfl_id": "910GCHSLHRS",
+  "lat": 51.405557,
+  "lon": 0.057418,
+  "train_min": 25,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "2078",
+  "rightmove_name": "Chislehurst Station"
+ },
+ {
+  "name": "Sidcup",
+  "tfl_id": "910GSIDCUP",
+  "lat": 51.43387,
+  "lon": 0.103795,
+  "train_min": 24,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "8252",
+  "rightmove_name": "Sidcup Station"
+ },
+ {
+  "name": "Waddon",
+  "tfl_id": "910GWADDON",
+  "lat": 51.367398,
+  "lon": -0.117336,
+  "train_min": 23,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "9500",
+  "rightmove_name": "Waddon Station"
+ },
+ {
+  "name": "South Croydon",
+  "tfl_id": "910GSCROYDN",
+  "lat": 51.362965,
+  "lon": -0.093457,
+  "train_min": 19,
+  "lines": [
+   "southern",
+   "thameslink"
+  ],
+  "rightmove_id": "8384",
+  "rightmove_name": "South Croydon Station"
+ },
+ {
+  "name": "Albany Park",
+  "tfl_id": "910GALBNYPK",
+  "lat": 51.435453,
+  "lon": 0.125737,
+  "train_min": 30,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "122",
+  "rightmove_name": "Albany Park Station"
+ },
+ {
+  "name": "Wallington",
+  "tfl_id": "910GWALNGTN",
+  "lat": 51.360386,
+  "lon": -0.150833,
+  "train_min": 26,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "9533",
+  "rightmove_name": "Wallington Station"
+ },
+ {
+  "name": "Petts Wood",
+  "tfl_id": "910GPETSWD",
+  "lat": 51.388619,
+  "lon": 0.074481,
+  "train_min": 26,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "7202",
+  "rightmove_name": "Petts Wood Station"
+ },
+ {
+  "name": "Carshalton Beeches",
+  "tfl_id": "910GCRSHLTB",
+  "lat": 51.357411,
+  "lon": -0.169797,
+  "train_min": 29,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "1835",
+  "rightmove_name": "Carshalton Beeches Station"
+ },
+ {
+  "name": "Sanderstead",
+  "tfl_id": "910GSDSD",
+  "lat": 51.348283,
+  "lon": -0.093678,
+  "train_min": 22,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "7949",
+  "rightmove_name": "Sanderstead Station"
+ },
+ {
+  "name": "Purley Oaks",
+  "tfl_id": "910GPURLEYO",
+  "lat": 51.347046,
+  "lon": -0.098856,
+  "train_min": 25,
+  "lines": [
+   "southern"
+  ],
+  "rightmove_id": "7475",
+  "rightmove_name": "Purley Oaks Station"
+ },
+ {
+  "name": "Bexley",
+  "tfl_id": "910GBEXLEY",
+  "lat": 51.440219,
+  "lon": 0.147903,
+  "train_min": 28,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "923",
+  "rightmove_name": "Bexley Station"
+ },
+ {
+  "name": "Purley",
+  "tfl_id": "910GPURLEY",
+  "lat": 51.337579,
+  "lon": -0.114035,
+  "train_min": 25,
+  "lines": [
+   "southern",
+   "thameslink"
+  ],
+  "rightmove_id": "7472",
+  "rightmove_name": "Purley Station"
+ },
+ {
+  "name": "Orpington",
+  "tfl_id": "910GORPNGTN",
+  "lat": 51.373296,
+  "lon": 0.089091,
+  "train_min": 15,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "6911",
+  "rightmove_name": "Orpington Station"
+ },
+ {
+  "name": "Coulsdon South",
+  "tfl_id": "910GCOLSDNS",
+  "lat": 51.315838,
+  "lon": -0.137887,
+  "train_min": 21,
+  "lines": [
+   "thameslink"
+  ],
+  "rightmove_id": "2369",
+  "rightmove_name": "Coulsdon South Station"
+ },
+ {
+  "name": "Chelsfield",
+  "tfl_id": "910GCHLSFLD",
+  "lat": 51.356256,
+  "lon": 0.10907,
+  "train_min": 20,
+  "lines": [
+   "southeastern"
+  ],
+  "rightmove_id": "1991",
+  "rightmove_name": "Chelsfield Station"
+ }
+]

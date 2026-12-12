@@ -1,0 +1,1452 @@
+{
+ "generated_at": "2026-12-12T18:15:48+00:00",
+ "criteria": {
+  "max_price": 2000,
+  "stretch_price": 2100,
+  "max_walk_min": 15,
+  "max_train_min": 30,
+  "move_in_by": "2027-01-10"
+ },
+ "sources": {
+  "rightmove": {
+   "ok": true,
+   "stations_searched": 3,
+   "stations_failed": 0,
+   "raw_results": 66,
+   "kept": 31
+  },
+  "zoopla": {
+   "ok": false,
+   "note": "Not enabled — Zoopla blocks automated requests."
+  }
+ },
+ "listings": [
+  {
+   "id": "rm-95300118",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95300118",
+   "address": "Tower Bridge Road Southwark SE1",
+   "lat": 51.49565,
+   "lon": -0.08373,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "A well-presented one bedroom apartment situated on the first floor of a sought-after development on Tower Bridge Road, ideally located for the amenities of London Bridge.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/16397ceaa/95300118/16397ceaad92e1ffa1d2288aa9172b31_max_476x317.jpeg",
+   "agent": "Cluttons, Tower Bridge - Lettings",
+   "available": "2026-11-16",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 14,
+     "train_min": 2,
+     "total_min": 16
+    }
+   ],
+   "listed_at": "2026-11-10T09:09:08Z",
+   "update_reason": "price_reduced",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96356469",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96356469",
+   "address": "West Square, London, UK, SE11",
+   "lat": 51.494587,
+   "lon": -0.103296,
+   "price_pcm": 2100,
+   "price_display": "£2,100 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "*SPACIOUS ONE BEDROOM FLAT* Located in this Georgian terrace and nestled within this popular West Square.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2a2bf3217/96356469/2a2bf32172523142f3bdb6ad986b5d91_max_476x317.jpeg",
+   "agent": "Winkworth, Kennington",
+   "available": "2027-01-08",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 3,
+     "train_min": 4,
+     "total_min": 7
+    },
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 11,
+     "train_min": 6,
+     "total_min": 17
+    }
+   ],
+   "listed_at": "2026-12-11T09:41:09Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95385735",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95385735",
+   "address": "The Waterloo Estate, Waterloo London SE1",
+   "lat": 51.50231,
+   "lon": -0.10739,
+   "price_pcm": 2080,
+   "price_display": "£2,080 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "A well presented one bedroom apartment available immediately | Close to Waterloo and Southwark Stations |Professional landlord offering | Photos of a similar flat",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/815d8116a/95385735/815d8116a38cfb16e30d139bb8745ad6_max_476x317.jpeg",
+   "agent": "Grainger, South",
+   "available": "2026-10-31",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Southwark",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 4,
+     "train_min": 2,
+     "total_min": 6
+    },
+    {
+     "name": "London Waterloo East",
+     "lines": [
+      "southeastern"
+     ],
+     "walk_min": 3,
+     "train_min": 4,
+     "total_min": 7
+    },
+    {
+     "name": "Waterloo",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 8,
+     "train_min": 3,
+     "total_min": 11
+    }
+   ],
+   "listed_at": "2026-11-11T21:49:16Z",
+   "update_reason": "price_reduced",
+   "borderline": [],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96287208",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96287208",
+   "address": "Portland Street, Elephant and Castle, London, SE17",
+   "lat": 51.48811,
+   "lon": -0.09141,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set on the 8th floor, this 1 bedroom flat boasts well arranged interiors including a large reception room, an open-plan kitchen and good-sized double bedroom.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cd0727273/96287208/cd07272730c398e404093a689fe7472b_max_476x317.jpeg",
+   "agent": "Foxtons, Elephant & Castle",
+   "available": null,
+   "furnish": "Part furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 13,
+     "train_min": 4,
+     "total_min": 17
+    }
+   ],
+   "listed_at": "2026-12-09T10:34:10Z",
+   "update_reason": "new",
+   "borderline": [
+    "Part furnished",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96172077",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96172077",
+   "address": "New Kent Road, London, SE1",
+   "lat": 51.494217,
+   "lon": -0.091362,
+   "price_pcm": 1850,
+   "price_display": "£1,850 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "This flat is located on the vibrant New Kent Road which offers a perfect blend of modern living and convenience. The spacious living area is bright and airy, providing a great space for relaxing and entertaining. The well-appointed kitchen features sleek, high-quality appliances and gr...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/857073757/96172077/8570737570a90dbb1f7e6678a9724e3b_max_476x317.jpeg",
+   "agent": "Aspire, Clapham - Lettings",
+   "available": "2026-12-05",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 8,
+     "train_min": 4,
+     "total_min": 12
+    },
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 12,
+     "train_min": 2,
+     "total_min": 14
+    }
+   ],
+   "listed_at": "2026-12-05T01:52:13Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96171624",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96171624",
+   "address": "Brandon Street, Walworth, London, SE17",
+   "lat": 51.489662,
+   "lon": -0.091189,
+   "price_pcm": 1521,
+   "price_display": "£1,521 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "Brandon Street, SE17 Next Door Properties are delighted to present this modern onebedroom flat, situated in Marnock House on Brandon Street in Walworth. The property offers a spacious double bedroom, a separate reception room and a fully fitted kitchen. The modern bathroom f...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7488a40ec/96171624/7488a40ecd88cca08f8fb3fb3bb4531d_max_476x317.jpeg",
+   "agent": "Next Door Properties, London",
+   "available": "2026-12-12",
+   "furnish": "Part furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 11,
+     "train_min": 4,
+     "total_min": 15
+    }
+   ],
+   "listed_at": "2026-12-05T00:39:06Z",
+   "update_reason": "new",
+   "borderline": [
+    "Part furnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95875602",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95875602",
+   "address": "Falmouth Road, London",
+   "lat": 51.496181,
+   "lon": -0.094735,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "House",
+   "summary": "Nestled on the charming Falmouth Road in London, this delightful one-bedroom house offers a perfect blend of comfort and convenience. Spanning an inviting 506 square feet, the property is ideal for individuals or couples seeking a cosy retreat in the heart of the city. Upon entering, you...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ed6770166/95875602/ed6770166e24f9623cf432498f3638b1_max_476x317.jpeg",
+   "agent": "Mays Management, London",
+   "available": "2026-11-26",
+   "furnish": "Ask agent",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 6,
+     "train_min": 4,
+     "total_min": 10
+    },
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 2,
+     "total_min": 11
+    }
+   ],
+   "listed_at": "2026-11-26T11:41:28Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Furnishing not stated"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96138510",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96138510",
+   "address": "Canterbury Place, Elephant and Castle, London",
+   "lat": 51.490288,
+   "lon": -0.101632,
+   "price_pcm": 1600,
+   "price_display": "£1,600 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "**ALL BILLS INCLUDED** Introducing a newly available gem in the market - a fully refurbished studio apartment located just a brief 10-minute walk from Elephant and Castle tube station. This property has undergone a thorough renovation, elevating it to a high standard, complete with a brand-new, ...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bd0cd444c/96138510/bd0cd444cbf32f4a632773cc30bfbfb4_max_476x317.jpeg",
+   "agent": "Global House Estates, London",
+   "available": "2026-12-11",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 7,
+     "train_min": 4,
+     "total_min": 11
+    },
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 6,
+     "train_min": 6,
+     "total_min": 12
+    }
+   ],
+   "listed_at": "2026-12-04T08:46:23Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96093648",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96093648",
+   "address": "Weston Street London SE1",
+   "lat": 51.49828,
+   "lon": -0.08652,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "Set on the third floor of a popular low rise ex local authority development is this stunning one bedroom apartment. Offering an abundance of flexible living space and the perfect location for those looking for an easy commute and enjoy the full delights of SE1. Energy Efficiency Rating C.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d0449d34b/96093648/d0449d34b626bcfec14e574367b26a49_max_476x317.jpeg",
+   "agent": "Acorn, London Bridge",
+   "available": "2026-12-29",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 2,
+     "total_min": 11
+    }
+   ],
+   "listed_at": "2026-12-02T17:18:46Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96074151",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96074151",
+   "address": "Penton Place, London, UK, SE17",
+   "lat": 51.488762,
+   "lon": -0.099562,
+   "price_pcm": 2100,
+   "price_display": "£2,100 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "A beautifully designed one bedroom apartment with private garden and communal roof terrace, in the highly sought-after Pullens Buildings. Security deposit - £2423.06 Council tax band - A",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bb72dae4d/96074151/bb72dae4d56a25f4f2f8070e62051c0f_max_476x317.jpeg",
+   "agent": "Winkworth, Kennington",
+   "available": "2027-01-07",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 7,
+     "train_min": 6,
+     "total_min": 13
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 4,
+     "total_min": 13
+    }
+   ],
+   "listed_at": "2026-12-02T12:55:53Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96005976",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96005976",
+   "address": "Gilbert Road, London, SE11",
+   "lat": 51.492351,
+   "lon": -0.107845,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "A bright & cosy one bedroom apartment located on the ground floor of a low traffic neighborhood in Kennington",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ccf12b672/96005976/ccf12b6720add19dd2315c003f77d2d7_max_476x317.jpeg",
+   "agent": "Daniel Cobb, Kennington",
+   "available": "2026-12-19",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 7,
+     "train_min": 6,
+     "total_min": 13
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 4,
+     "total_min": 13
+    }
+   ],
+   "listed_at": "2026-12-01T11:42:57Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96005388",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96005388",
+   "address": "Alscot Road London SE1",
+   "lat": 51.49323,
+   "lon": -0.07492,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "A spacious one bedroom apartment set within a quiet residential development on Alscot Road. Unlike most, this one bedroom apartment stands at an impressive 546sq ft. Energy Efficiency Rating D.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5d5d3e3f5/96005388/5d5d3e3f5c1f099f256d3f2e3e143585_max_476x317.jpeg",
+   "agent": "Acorn, London Bridge",
+   "available": "2026-12-12",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Bermondsey",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 14,
+     "train_min": 2,
+     "total_min": 16
+    }
+   ],
+   "listed_at": "2026-12-01T11:33:09Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95988630",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95988630",
+   "address": "Newington Causeway, Elephant and Castle, London, SE1",
+   "lat": 51.49624,
+   "lon": -0.09928,
+   "price_pcm": 1600,
+   "price_display": "£1,600 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set on the 8th floor, this studio flat boasts wonderful interiors including a bright kitchen, lovely studio room and a sleek shower room.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/626955e66/95988630/626955e668c6df04f0badba38da2205b_max_476x317.jpeg",
+   "agent": "Foxtons, Elephant & Castle",
+   "available": null,
+   "furnish": "Part furnished",
+   "parking": true,
+   "parking_note": "Yes",
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 3,
+     "train_min": 4,
+     "total_min": 7
+    },
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 11,
+     "train_min": 2,
+     "total_min": 13
+    }
+   ],
+   "listed_at": "2026-11-30T18:39:16Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Part furnished",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95735112",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95735112",
+   "address": "Pardoner St, London, SE1",
+   "lat": 51.497734,
+   "lon": -0.086628,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "No agents or company letsThe AreaA one-bedroom, fully furnished ground floor flat with a newly refurbished kitchen and bathroom, available to rent from 18 December 2026. The flat is in SE1, a shor... ** Property Reference: 3121121 **",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/add7e6cbc/95735112/add7e6cbc3d61de08acd99809f9ff585_max_476x317.jpeg",
+   "agent": "OpenRent, London",
+   "available": "2026-12-18",
+   "furnish": "Furnished",
+   "parking": true,
+   "parking_note": "Private",
+   "commute": [
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 2,
+     "total_min": 11
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 15,
+     "train_min": 4,
+     "total_min": 19
+    }
+   ],
+   "listed_at": "2026-11-22T23:06:14Z",
+   "update_reason": "price_reduced",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-111422957",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/111422957",
+   "address": "Wadding Street, London, SE17",
+   "lat": 51.491512,
+   "lon": -0.091055,
+   "price_pcm": 2097,
+   "price_display": "£2,097 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "A truly wonderful new pub conversation is available now with some striking features. High ceilings, large sash windows, solid wood flooring, branded appliances, and lots of storage. The extra benefit of a walk-in wardrobe with space for a workstation. Contact Cubix to view.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbd91db5d/111422957/bbd91db5d8c8791f6ddc01d63cdccfec_max_476x317.jpeg",
+   "agent": "Cubix Estate Agents, London",
+   "available": "2026-11-28",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 4,
+     "total_min": 13
+    }
+   ],
+   "listed_at": "2021-08-04T13:33:58Z",
+   "update_reason": "price_reduced",
+   "borderline": [],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-94732572",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/94732572",
+   "address": "Wincott Street, London, SE11",
+   "lat": 51.49188,
+   "lon": -0.108627,
+   "price_pcm": 1690,
+   "price_display": "£1,690 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "PRIVATE ADVERT - ESTATE AGENTS ARE NOT WELCOME - DO NOT CALL 40 square metre, spacious and bright studio flat in Kennington. Flat is being offered fully furnished (or semi / unfurnished if prefer... ** Property Reference: 3086737 **",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/406078c7e/94732572/406078c7e2f042aaeeecfe2d1fb5ce57_max_476x317.jpeg",
+   "agent": "OpenRent, London",
+   "available": "2026-12-22",
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": true,
+   "parking_note": "Yes",
+   "commute": [
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 7,
+     "train_min": 6,
+     "total_min": 13
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 10,
+     "train_min": 4,
+     "total_min": 14
+    }
+   ],
+   "listed_at": "2026-10-26T13:12:16Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Studio",
+    "Furnished or unfurnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-94806330",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/94806330",
+   "address": "Wadding Street, London, SE17",
+   "lat": 51.491512,
+   "lon": -0.091055,
+   "price_pcm": 2100,
+   "price_display": "£2,100 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "Available to occupy NOW! A beautifully presented one double bedroom conversion set on the top floor of this former public house, located within walking distance of transport links from Borough and Elephant and Castle Tube Stations. The property beautifully presented with att...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7bd117a6/94806330/d7bd117a6f04e1fc0032e5f68b3f01ee_max_476x317.jpeg",
+   "agent": "Stirling Ackroyd Lettings, Bermondsey",
+   "available": "2026-12-18",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 4,
+     "total_min": 13
+    }
+   ],
+   "listed_at": "2026-10-27T17:25:58Z",
+   "update_reason": "price_reduced",
+   "borderline": [],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95304225",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95304225",
+   "address": "Lower Marsh, Waterloo",
+   "lat": 51.500904,
+   "lon": -0.112373,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "One bedroom apartment benefits from large windows and high ceilings and wooden flooring throughout set within in a boutique style development of only 6 flats.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/20cf2f6e8/95304225/20cf2f6e8938e87517d7f4b20b75cd54_max_476x317.jpeg",
+   "agent": "Marsh & Parsons, London Bridge",
+   "available": null,
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Waterloo",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 5,
+     "train_min": 3,
+     "total_min": 8
+    },
+    {
+     "name": "London Waterloo East",
+     "lines": [
+      "southeastern"
+     ],
+     "walk_min": 7,
+     "train_min": 4,
+     "total_min": 11
+    },
+    {
+     "name": "Southwark",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 10,
+     "train_min": 2,
+     "total_min": 12
+    },
+    {
+     "name": "Westminster",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 14,
+     "train_min": 5,
+     "total_min": 19
+    }
+   ],
+   "listed_at": "2026-11-10T10:13:49Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95007945",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95007945",
+   "address": "Flint Street London SE17",
+   "lat": 51.4898,
+   "lon": -0.08736,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "Well-presented one-bedroom apartment offering 473 sq. ft. of accommodation, featuring a spacious reception room, separate fitted kitchen, generous double bedroom and modern bathroom. Ideally located on Flint Street, SE17, with excellent transport links and local amenities nearby.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/32cfde233/95007945/32cfde233937f9bc8bc07919f85af06b_max_476x317.jpeg",
+   "agent": "Acorn, Kennington",
+   "available": "2026-11-09",
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 14,
+     "train_min": 4,
+     "total_min": 18
+    }
+   ],
+   "listed_at": "2026-11-02T13:17:27Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Furnished or unfurnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95045274",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95045274",
+   "address": "Flint Street London SE17",
+   "lat": 51.4898,
+   "lon": -0.08736,
+   "price_pcm": 1950,
+   "price_display": "£1,950 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "Well-presented one-bedroom apartment featuring a spacious open-plan living area, generous double bedroom and private balcony. Ideally located on Flint Street, SE17.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d339d47ee/95045274/d339d47eed94fe1bd1510e97535dbaea_max_476x317.jpeg",
+   "agent": "Acorn, Kennington",
+   "available": "2026-11-28",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 14,
+     "train_min": 4,
+     "total_min": 18
+    }
+   ],
+   "listed_at": "2026-11-03T10:58:44Z",
+   "update_reason": "price_reduced",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95438742",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95438742",
+   "address": "Browning Street, Elephant and Castle, London, SE17",
+   "lat": 51.48988,
+   "lon": -0.09551,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Situated on the ground floor of a converted Victorian property, this stylish one bedroom apartment is situated over two floors and benefits from bright and spacious interiors.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2ad286d0/95438742/a2ad286d084c24b78febbb2d87c2894d_max_476x317.jpeg",
+   "agent": "Foxtons, Elephant & Castle",
+   "available": null,
+   "furnish": "Ask agent",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 8,
+     "train_min": 4,
+     "total_min": 12
+    },
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 12,
+     "train_min": 6,
+     "total_min": 18
+    }
+   ],
+   "listed_at": "2026-11-13T10:34:14Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnishing not stated",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95413704",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95413704",
+   "address": "Lant Street, Borough, London",
+   "lat": 51.501193,
+   "lon": -0.095829,
+   "price_pcm": 2100,
+   "price_display": "£2,100 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "A BRIGHT AND AIRY, FURNISHED ONE BEDROOM APARTMENT, SITUATED ON THE THIRD FLOOR OF THIS CONTEMPORARY DEVELOPMENT.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/13c62810e/95413704/13c62810e484414f8734eef0bd803f3d_max_476x317.jpeg",
+   "agent": "Murray & Currie, Edinburgh",
+   "available": "2027-01-06",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 3,
+     "train_min": 2,
+     "total_min": 5
+    },
+    {
+     "name": "Southwark",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 12,
+     "train_min": 2,
+     "total_min": 14
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 13,
+     "train_min": 4,
+     "total_min": 17
+    },
+    {
+     "name": "London Waterloo East",
+     "lines": [
+      "southeastern"
+     ],
+     "walk_min": 15,
+     "train_min": 4,
+     "total_min": 19
+    }
+   ],
+   "listed_at": "2026-11-12T15:01:24Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-94936563",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/94936563",
+   "address": "Empire Square South, Borough",
+   "lat": 51.50049,
+   "lon": -0.089635,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "A well presented one bedroom apartment situated on the 6th floor of this modern development moments from Borough station. Reception room featuring large windows allowing lots of natural light, open-plan kitchen, spacious double bedroom and good storage.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8234ecac9/94936563/8234ecac9d9cabf54ab93c155e9634b3_max_476x317.jpeg",
+   "agent": "Dexters, London Bridge",
+   "available": null,
+   "furnish": "Ask agent",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 4,
+     "train_min": 2,
+     "total_min": 6
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 15,
+     "train_min": 4,
+     "total_min": 19
+    }
+   ],
+   "listed_at": "2026-10-30T12:10:36Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnishing not stated",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-94718442",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/94718442",
+   "address": "St. Olaves Estate, Tower Bridge",
+   "lat": 51.500447,
+   "lon": -0.07655,
+   "price_pcm": 1400,
+   "price_display": "£1,400 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "Studio apartment briefly comprises a large open plan reception with plenty of storage space, a separate kitchen and bathroom. The apartment is situated perfectly as its just a short walk to the City and is also only a few minutes to London Bridge station.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5eba28dfb/94718442/5eba28dfb8e6ad677a523e426a31b803_max_476x317.jpeg",
+   "agent": "Marsh & Parsons, London Bridge",
+   "available": null,
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Bermondsey",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 14,
+     "train_min": 2,
+     "total_min": 16
+    }
+   ],
+   "listed_at": "2026-10-26T09:32:20Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Studio",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-94318602",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/94318602",
+   "address": "Great Dover Street, Borough",
+   "lat": 51.497412,
+   "lon": -0.089759,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "A very well presented one bedroom apartment split over three levels and has just been fully refurbished. Has a modern kitchen, plenty of natural light and a large bedroom.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f77ecd75/94318602/7f77ecd75aa82a7bb061514d9dcc5d74_max_476x317.jpeg",
+   "agent": "Dexters, London Bridge",
+   "available": null,
+   "furnish": "Ask agent",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Borough",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 8,
+     "train_min": 2,
+     "total_min": 10
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 11,
+     "train_min": 4,
+     "total_min": 15
+    }
+   ],
+   "listed_at": "2026-10-14T18:27:14Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnishing not stated",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-94979421",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/94979421",
+   "address": "Penton Place, London, SE17",
+   "lat": 51.489067,
+   "lon": -0.101835,
+   "price_pcm": 1795,
+   "price_display": "£1,795 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "Ground Floor 1 Bedroom/ Studio Flat with generous bath and generous kitchen and private large sunny private garden with rear access. Please ensure you have a home owner Gaurantor if on benefits. T... ** Property Reference: 3012605 **",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bdba6d736/94979421/bdba6d7362c91973b2b8cb1338bcdd06_max_476x317.jpeg",
+   "agent": "OpenRent, London",
+   "available": "2026-12-27",
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": true,
+   "parking_note": "Private",
+   "commute": [
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 5,
+     "train_min": 6,
+     "total_min": 11
+    },
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 4,
+     "total_min": 13
+    }
+   ],
+   "listed_at": "2026-10-31T22:05:06Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Studio",
+    "Furnished or unfurnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-93704163",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/93704163",
+   "address": "Walworth Road, Elephant and Castle, London, SE17",
+   "lat": 51.48745,
+   "lon": -0.09489,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Arranged on the 3rd floor, this outstanding studio apartment offers a contemporary open plan kitchen with integrated appliances and a private balcony.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f19ab07fc/93704163/f19ab07fcda29854a5708f259ef123cd_max_476x317.jpeg",
+   "agent": "Foxtons, Elephant & Castle",
+   "available": null,
+   "furnish": "Part furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Elephant & Castle",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 12,
+     "train_min": 4,
+     "total_min": 16
+    },
+    {
+     "name": "Kennington",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 12,
+     "train_min": 6,
+     "total_min": 18
+    }
+   ],
+   "listed_at": "2026-09-29T14:33:39Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Part furnished",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-93559920",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/93559920",
+   "address": "Grange Gardens, Haven Way, SE1",
+   "lat": 51.496578,
+   "lon": -0.0759,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 0,
+   "type": "Flat",
+   "summary": "Welcome to this charming studio apartment on Haven Way, London. This modern property offers a comfortable living space, making it an ideal choice for individuals or couples seeking a stylish urban retreat. As you enter, you will be greeted by a spacious reception room that is bathed in n...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6c2f67e62/93559920/6c2f67e62f69bad75500ca132d651937_max_476x317.jpeg",
+   "agent": "Stone, London",
+   "available": "2026-09-25",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Bermondsey",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 13,
+     "train_min": 2,
+     "total_min": 15
+    }
+   ],
+   "listed_at": "2026-09-25T09:29:36Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95686965",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95686965",
+   "address": "Barbican, John Trundle Court",
+   "lat": 51.520525,
+   "lon": -0.096939,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 0,
+   "type": "Flat",
+   "summary": "A charming studio apartment within the Barbican, with a bright west facing aspect, balcony and a modernised interior including updated kitchen & bathroom.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce7c35faa/95686965/ce7c35faae30281b49beab7077ba5e5a_max_476x317.jpeg",
+   "agent": "Frank Harris & Co., City, Barbican & Clerkenwell",
+   "available": null,
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Moorgate",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 10,
+     "train_min": 4,
+     "total_min": 14
+    },
+    {
+     "name": "Farringdon",
+     "lines": [
+      "thameslink"
+     ],
+     "walk_min": 9,
+     "train_min": 10,
+     "total_min": 19
+    },
+    {
+     "name": "Old Street",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 14,
+     "train_min": 6,
+     "total_min": 20
+    },
+    {
+     "name": "City Thameslink",
+     "lines": [
+      "thameslink"
+     ],
+     "walk_min": 13,
+     "train_min": 8,
+     "total_min": 21
+    }
+   ],
+   "listed_at": "2026-11-20T11:27:50Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95078388",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95078388",
+   "address": "City Road, Old Street",
+   "lat": 51.524077,
+   "lon": -0.087846,
+   "price_pcm": 2097,
+   "price_display": "£2,097 pcm",
+   "beds": 0,
+   "type": "Flat",
+   "summary": "A modern studio apartment with a freshly decorated interior and new appliances. Situated in a well maintained development with 24hr porters & communal gardens.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9918181/95078388/8e9918181b95351252e5a3af7300d9aa_max_476x317.jpeg",
+   "agent": "Frank Harris & Co., City, Barbican & Clerkenwell",
+   "available": null,
+   "furnish": "Part furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Old Street",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 3,
+     "train_min": 6,
+     "total_min": 9
+    },
+    {
+     "name": "Moorgate",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 10,
+     "train_min": 4,
+     "total_min": 14
+    }
+   ],
+   "listed_at": "2026-11-03T17:31:31Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Part furnished",
+    "Move-in date: ask agent"
+   ],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-94767975",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/94767975",
+   "address": "West Smithfield, Farringdon",
+   "lat": 51.518834,
+   "lon": -0.100593,
+   "price_pcm": 2100,
+   "price_display": "£2,100 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "A one bedroom period property in the historic West Smithfield. The flat has wooden flooring, fitted storage in the bedroom and large sash windows.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fb1219856/94767975/fb1219856fdc701ff9893cf16f6e1c4f_max_476x317.jpeg",
+   "agent": "Dexters, Clerkenwell",
+   "available": null,
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Farringdon",
+     "lines": [
+      "thameslink"
+     ],
+     "walk_min": 5,
+     "train_min": 10,
+     "total_min": 15
+    },
+    {
+     "name": "City Thameslink",
+     "lines": [
+      "thameslink"
+     ],
+     "walk_min": 9,
+     "train_min": 8,
+     "total_min": 17
+    },
+    {
+     "name": "Moorgate",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 13,
+     "train_min": 4,
+     "total_min": 17
+    },
+    {
+     "name": "London Blackfriars",
+     "lines": [
+      "thameslink"
+     ],
+     "walk_min": 13,
+     "train_min": 5,
+     "total_min": 18
+    }
+   ],
+   "listed_at": "2026-10-27T10:17:19Z",
+   "update_reason": "new",
+   "borderline": [
+    "Move-in date: ask agent"
+   ],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:13:55+00:00",
+   "status": "active"
+  }
+ ]
+}

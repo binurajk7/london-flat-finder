@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>London Flat Finder</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>London Flat Finder</h1>
+    <p class="sub">1-bed furnished · ≤15 min walk · one train ≤30 min to <strong>London Bridge</strong> · move in before 10 Jan</p>
+  </div>
+  <div id="status" class="status">Loading…</div>
+</header>
+
+<section class="controls" aria-label="Sort and filter">
+  <div class="row">
+    <label class="field">
+      <span>Sort</span>
+      <select id="sort">
+        <option value="newest">Newly listed</option>
+        <option value="price">Price: low → high</option>
+        <option value="walk">Walk to station</option>
+        <option value="commute">Total commute</option>
+        <option value="available">Move-in date</option>
+      </select>
+    </label>
+    <label class="field grow">
+      <span>Search</span>
+      <input id="q" type="search" placeholder="Street, area, postcode, station…">
+    </label>
+    <div class="view-toggle" role="tablist">
+      <button id="v-list" class="on" type="button">List</button>
+      <button id="v-map" type="button">Map</button>
+    </div>
+  </div>
+  <div class="row chips" id="lineChips"></div>
+  <div class="row toggles">
+    <label><input type="checkbox" id="f-parking"> 🅿 Parking only</label>
+    <label><input type="checkbox" id="f-ideal"> ≤ £1,800 only</label>
+    <label><input type="checkbox" id="f-borderline" checked> Show borderline</label>
+    <label class="stretch"><input type="checkbox" id="f-stretch"> Stretch budget £2,000–2,100</label>
+    <label><input type="checkbox" id="f-starred"> ★ Shortlist only</label>
+    <label><input type="checkbox" id="f-hidden"> Show hidden</label>
+  </div>
+</section>
+
+<main class="layout" id="layout">
+  <div class="results">
+    <p id="count" class="count"></p>
+    <ol id="list" class="list"></ol>
+  </div>
+  <div id="map" class="map" aria-label="Map of listings"></div>
+</main>
+
+<footer class="foot">
+  Refreshed automatically every morning from Rightmove. Walk times are estimates from the map (straight line × 1.3 at 5 km/h); train times are typical weekday-morning direct trains from TfL.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
