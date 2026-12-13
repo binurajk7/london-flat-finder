@@ -23,7 +23,8 @@ CACHE_FILE = ROOT / "data" / "detail_cache.json"
 
 # ---- criteria -------------------------------------------------------------
 MAX_PRICE = 2000          # hard budget (pcm)
-STRETCH_PRICE = 2100      # shown only when the "stretch" toggle is on
+STRETCH_PRICE = 2100      # 1-bed upper limit (shown under "Over £2,000")
+TWO_BED_MAX_PRICE = 2200  # 2-bed flats are included below this
 MAX_WALK_MIN = 15
 MAX_TRAIN_MIN = 30
 MOVE_IN_BY = dt.date(2027, 1, 10)   # available strictly before this date
@@ -131,8 +132,8 @@ def search_station(rm_id):
         params = {
             "locationIdentifier": f"STATION^{rm_id}",
             "radius": SEARCH_RADIUS_MILES,
-            "maxPrice": STRETCH_PRICE,
-            "maxBedrooms": 1,
+            "maxPrice": TWO_BED_MAX_PRICE,
+            "maxBedrooms": 2,
             "sortType": 6,  # newest first
             "includeLetAgreed": "false",
             "letType": "longTerm",
@@ -214,7 +215,8 @@ def evaluate(p, d, stations, today):
         return None, "too far from a station"
 
     price = monthly(p["price"])
-    if price > STRETCH_PRICE or price < MIN_PRICE:
+    beds = p.get("bedrooms") or 0
+    if price < MIN_PRICE or price > (TWO_BED_MAX_PRICE if beds == 2 else STRETCH_PRICE):
         return None, "price"
     if (p.get("propertySubType") or "").lower() in ("parking", "garage", "land") or \
             NOT_A_HOME_RE.search((p.get("displayAddress") or "") + " " + (p.get("summary") or "")):
@@ -227,10 +229,9 @@ def evaluate(p, d, stations, today):
         return None, "short let"
 
     borderline = []
-    beds = p.get("bedrooms") or 0
     if beds == 0 or (p.get("propertySubType") or "").lower() == "studio":
         borderline.append("Studio")
-    elif beds > 1:
+    elif beds > 2:
         return None, "beds"
 
     furnish = (d.get("furnish") or "").strip()
@@ -299,7 +300,7 @@ def evaluate(p, d, stations, today):
         "listed_at": p.get("firstVisibleDate"),
         "update_reason": (p.get("listingUpdate") or {}).get("listingUpdateReason"),
         "borderline": borderline,
-        "stretch": price > MAX_PRICE,
+        "stretch": price > MAX_PRICE and beds < 2,
     }, None
 
 
@@ -357,7 +358,8 @@ def main():
     for p in raw.values():
         if not p.get("location") or not p["location"].get("latitude"):
             continue
-        if not MIN_PRICE <= monthly(p["price"]) <= STRETCH_PRICE:
+        limit = TWO_BED_MAX_PRICE if p.get("bedrooms") == 2 else STRETCH_PRICE
+        if not MIN_PRICE <= monthly(p["price"]) <= limit:
             continue
         if not commute_options(p["location"]["latitude"], p["location"]["longitude"], stations):
             continue
@@ -420,7 +422,7 @@ def main():
     out = {
         "generated_at": now.isoformat(),
         "criteria": {
-            "max_price": MAX_PRICE, "stretch_price": STRETCH_PRICE,
+            "max_price": MAX_PRICE, "stretch_price": STRETCH_PRICE, "two_bed_max_price": TWO_BED_MAX_PRICE,
             "max_walk_min": MAX_WALK_MIN, "max_train_min": MAX_TRAIN_MIN,
             "move_in_by": MOVE_IN_BY.isoformat(),
         },

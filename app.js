@@ -7,9 +7,27 @@ const LINE_INFO = {
   southeastern: { name: "Southeastern", color: "#1f8ec9" },
   southern: { name: "Southern", color: "#4f9a2a" },
 };
+const PRICE_BANDS = {
+  "lt1500": (p) => p < 1500,
+  "1500-1750": (p) => p >= 1500 && p < 1750,
+  "1750-2000": (p) => p >= 1750 && p <= 2000,
+  "gt2000": (p) => p > 2000,
+};
+const DEFAULT_BANDS = ["lt1500", "1500-1750", "1750-2000"];
 const NEW_HOURS = 48;
 const IDEAL = 1800;
 const BUDGET = 2000;
+const TWO_BED_BUDGET = 2200;
+
+// checkbox id -> [pref key, default]
+const OPTIONS = {
+  "f-parking": ["parking", false],
+  "f-twobed": ["twobed", true],
+  "f-borderline": ["borderline", true],
+  "f-starred": ["starred", false],
+  "f-hidestarred": ["hidestarred", false],
+  "f-hidden": ["hidden", false],
+};
 
 // ---- per-browser state (shortlist / hidden / UI prefs) ----
 const store = {
@@ -22,7 +40,7 @@ const store = {
 };
 const starred = new Set(store.get("lff.starred", []));
 const hidden = new Set(store.get("lff.hidden", []));
-const prefs = store.get("lff.prefs", {});
+const prefs = store.get("lff.prefs2", {});
 const save = () => {
   store.set("lff.starred", [...starred]);
   store.set("lff.hidden", [...hidden]);
@@ -30,12 +48,13 @@ const save = () => {
 
 let data = null;
 let activeLines = new Set(Object.keys(LINE_INFO));
+let activeBands = new Set(DEFAULT_BANDS);
 let map = null, markerLayer = null;
-const markers = new Map();
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const gbp = (n) => "£" + Number(n).toLocaleString("en-GB");
+const isTwoBed = (l) => l.beds === 2;
 
 function fmtDate(iso) {
   if (!iso) return null;
@@ -55,6 +74,11 @@ function ago(iso) {
 }
 const isNew = (l) => l.listed_at && (Date.now() - new Date(l.listed_at)) / 36e5 <= NEW_HOURS;
 
+function priceClass(l) {
+  if (l.price_pcm <= IDEAL) return "ideal";
+  return l.price_pcm <= (isTwoBed(l) ? TWO_BED_BUDGET : BUDGET) ? "ok" : "over";
+}
+
 function lineTag(id) {
   const li = LINE_INFO[id] || { name: id, color: "#666" };
   return `<span class="line-tag" style="background:${li.color}">${esc(li.name)}</span>`;
@@ -68,23 +92,18 @@ function availText(l) {
 }
 
 // ---- filtering / sorting ----
+const opt = (id) => $(id).checked;
+
 function visible() {
   const q = $("q").value.trim().toLowerCase();
-  const f = {
-    parking: $("f-parking").checked,
-    ideal: $("f-ideal").checked,
-    borderline: $("f-borderline").checked,
-    stretch: $("f-stretch").checked,
-    starred: $("f-starred").checked,
-    hidden: $("f-hidden").checked,
-  };
   return data.listings.filter((l) => {
-    if (l.stretch && !f.stretch) return false;
-    if (f.ideal && l.price_pcm > IDEAL) return false;
-    if (f.parking && !l.parking) return false;
-    if (!f.borderline && l.borderline.length) return false;
-    if (f.starred && !starred.has(l.id)) return false;
-    if (!f.hidden && hidden.has(l.id)) return false;
+    if (![...activeBands].some((b) => PRICE_BANDS[b](l.price_pcm))) return false;
+    if (isTwoBed(l) && !opt("f-twobed")) return false;
+    if (opt("f-parking") && !l.parking) return false;
+    if (!opt("f-borderline") && l.borderline.length) return false;
+    if (opt("f-starred") && !starred.has(l.id)) return false;
+    if (opt("f-hidestarred") && starred.has(l.id)) return false;
+    if (!opt("f-hidden") && hidden.has(l.id)) return false;
     if (!l.commute.some((c) => c.lines.some((x) => activeLines.has(x)))) return false;
     if (q) {
       const hay = [l.address, l.summary, l.agent, ...l.commute.map((c) => c.name)].join(" ").toLowerCase();
@@ -105,7 +124,7 @@ const SORTS = {
 // ---- rendering ----
 function card(l) {
   const c = l.commute[0];
-  const priceClass = l.price_pcm <= IDEAL ? "ideal" : l.price_pcm <= BUDGET ? "ok" : "over";
+  const two = isTwoBed(l);
   const alts = l.commute.slice(1, 3).map((o) => `${esc(o.name)} ${o.walk_min}+${o.train_min} min`).join(" · ");
   const tags = [];
   if (l.parking) tags.push(`<span class="tag parking" title="${esc(l.parking_note || "")}">🅿 PARKING</span>`);
@@ -117,17 +136,18 @@ function card(l) {
   const maps = `https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lon}`;
   const isStar = starred.has(l.id), isHidden = hidden.has(l.id);
   return `
-  <li class="card ${l.status === "gone" ? "gone" : ""} ${isHidden ? "hidden-item" : ""}" id="c-${esc(l.id)}">
+  <li class="card ${two ? "two-bed" : ""} ${l.status === "gone" ? "gone" : ""} ${isHidden ? "hidden-item" : ""}" id="c-${esc(l.id)}">
     <a class="thumb" href="${esc(l.url)}" target="_blank" rel="noopener">
       ${l.image ? `<img src="${esc(l.image)}" alt="" loading="lazy">` : ""}
       ${isNew(l) ? `<span class="new">NEW</span>` : ""}
     </a>
     <div class="body">
-      <div class="head">
-        <h2 class="addr"><a href="${esc(l.url)}" target="_blank" rel="noopener"><span class="pin">📍</span>${esc(l.address)}</a></h2>
-        <div class="price"><b class="${priceClass}">${gbp(l.price_pcm)} pcm</b>
-          ${l.previous_price ? `<s>was ${gbp(l.previous_price)}</s>` : ""}</div>
+      <div class="price-row">
+        <b class="price ${priceClass(l)}">${gbp(l.price_pcm)} <small>pcm</small></b>
+        ${l.previous_price ? `<s class="was">was ${gbp(l.previous_price)}</s>` : ""}
+        ${two ? `<span class="bed2">2 BED</span>` : ""}
       </div>
+      <h2 class="addr"><a href="${esc(l.url)}" target="_blank" rel="noopener"><span class="pin">📍</span>${esc(l.address)}</a></h2>
       <div class="commute">
         <span>🚶 <b>${c.walk_min} min</b> to <span class="st">${esc(c.name)}</span></span>
         <span>🚆 <b>${c.train_min} min</b> to London Bridge ${c.lines.map(lineTag).join("")}</span>
@@ -149,32 +169,36 @@ function card(l) {
 
 function render() {
   const items = visible().sort(SORTS[$("sort").value]);
-  const active = items.filter((l) => l.status !== "gone").length;
+  const active = items.filter((l) => l.status !== "gone");
   const newCount = items.filter(isNew).length;
-  $("count").textContent = `${active} listing${active === 1 ? "" : "s"}${newCount ? ` · ${newCount} new in the last 48h` : ""}`;
+  const twoCount = active.filter(isTwoBed).length;
+  $("count").textContent = `${active.length} listing${active.length === 1 ? "" : "s"}` +
+    (twoCount ? ` (${twoCount} 2-bed)` : "") + (newCount ? ` · ${newCount} new in the last 48h` : "");
   $("list").innerHTML = items.length ? items.map(card).join("") :
-    `<li class="empty">No listings match these filters. Try “Show borderline” or the stretch budget.</li>`;
+    `<li class="empty">No listings match these filters. Try another price range or “Include borderline” under More options.</li>`;
   renderMap(items);
-  store.set("lff.prefs", {
-    sort: $("sort").value, parking: $("f-parking").checked, ideal: $("f-ideal").checked,
-    borderline: $("f-borderline").checked, stretch: $("f-stretch").checked, lines: [...activeLines],
-  });
+
+  const changed = Object.entries(OPTIONS).filter(([id, [, def]]) => $(id).checked !== def).length;
+  $("moreBadge").hidden = !changed;
+  $("moreBadge").textContent = changed;
+
+  const p = { sort: $("sort").value, lines: [...activeLines], bands: [...activeBands] };
+  for (const [id, [key]] of Object.entries(OPTIONS)) p[key] = $(id).checked;
+  store.set("lff.prefs2", p);
 }
 
 function renderMap(items) {
   if (!map) return;
   markerLayer.clearLayers();
-  markers.clear();
   const pts = [];
   for (const l of items) {
-    const color = l.price_pcm <= IDEAL ? "#137a3f" : l.price_pcm <= BUDGET ? "#c77c02" : "#b42318";
-    const m = L.circleMarker([l.lat, l.lon], {
-      radius: l.parking ? 9 : 7, color: l.parking ? "#1d4ed8" : "#fff", weight: l.parking ? 3 : 1.5,
-      fillColor: color, fillOpacity: .9,
-    }).bindPopup(`<b>${esc(l.address)}</b><br>${gbp(l.price_pcm)} pcm · ${l.commute[0].total_min} min to London Bridge
-      ${l.parking ? "<br>🅿 Parking" : ""}<br><a href="${esc(l.url)}" target="_blank" rel="noopener">Rightmove ↗</a>`);
-    m.addTo(markerLayer);
-    markers.set(l.id, m);
+    const color = { ideal: "#137a3f", ok: "#c77c02", over: "#b42318" }[priceClass(l)];
+    L.circleMarker([l.lat, l.lon], {
+      radius: l.parking ? 9 : 7, color: l.parking ? "#1d4ed8" : isTwoBed(l) ? "#7c3aed" : "#fff",
+      weight: l.parking || isTwoBed(l) ? 3 : 1.5, fillColor: color, fillOpacity: .9,
+    }).bindPopup(`<b>${esc(l.address)}</b><br>${gbp(l.price_pcm)} pcm${isTwoBed(l) ? " · <b>2 bed</b>" : ""} ·
+      ${l.commute[0].total_min} min to London Bridge${l.parking ? "<br>🅿 Parking" : ""}
+      <br><a href="${esc(l.url)}" target="_blank" rel="noopener">Rightmove ↗</a>`).addTo(markerLayer);
     pts.push([l.lat, l.lon]);
   }
   if (pts.length) map.fitBounds(pts, { padding: [30, 30], maxZoom: 14 });
@@ -213,35 +237,59 @@ function buildLineChips() {
   ).join("");
 }
 
-function bind() {
-  for (const id of ["sort", "f-parking", "f-ideal", "f-borderline", "f-stretch", "f-starred", "f-hidden"]) {
-    $(id).addEventListener("change", render);
+function syncPriceChips() {
+  for (const b of $("priceChips").querySelectorAll("[data-price]")) {
+    b.setAttribute("aria-pressed", activeBands.has(b.dataset.price));
   }
+}
+
+function toggleIn(set, key) {
+  set.has(key) ? set.delete(key) : set.add(key);
+}
+
+function bind() {
+  $("sort").addEventListener("change", render);
+  for (const id of Object.keys(OPTIONS)) $(id).addEventListener("change", render);
+  // "Shortlisted only" and "Hide shortlisted" contradict each other
+  $("f-starred").addEventListener("change", () => { if (opt("f-starred")) { $("f-hidestarred").checked = false; render(); } });
+  $("f-hidestarred").addEventListener("change", () => { if (opt("f-hidestarred")) { $("f-starred").checked = false; render(); } });
   $("q").addEventListener("input", render);
   $("v-list").addEventListener("click", () => setView("list"));
   $("v-map").addEventListener("click", () => setView("map"));
   $("lineChips").addEventListener("click", (e) => {
     const b = e.target.closest("[data-line]");
     if (!b) return;
-    const id = b.dataset.line;
-    activeLines.has(id) ? activeLines.delete(id) : activeLines.add(id);
-    b.setAttribute("aria-pressed", activeLines.has(id));
+    toggleIn(activeLines, b.dataset.line);
+    b.setAttribute("aria-pressed", activeLines.has(b.dataset.line));
     render();
+  });
+  $("priceChips").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-price]");
+    if (!b) return;
+    toggleIn(activeBands, b.dataset.price);
+    syncPriceChips();
+    render();
+  });
+  // close the "More options" menu when clicking elsewhere
+  document.addEventListener("click", (e) => {
+    if (!$("more").contains(e.target)) $("more").open = false;
   });
   $("list").addEventListener("click", (e) => {
     const s = e.target.closest("[data-star]");
     const h = e.target.closest("[data-hide]");
-    if (s) { const id = s.dataset.star; starred.has(id) ? starred.delete(id) : starred.add(id); save(); render(); }
-    if (h) { const id = h.dataset.hide; hidden.has(id) ? hidden.delete(id) : hidden.add(id); save(); render(); }
+    if (s) { toggleIn(starred, s.dataset.star); save(); render(); }
+    if (h) { toggleIn(hidden, h.dataset.hide); save(); render(); }
   });
 }
 
 function applyPrefs() {
   if (prefs.sort) $("sort").value = prefs.sort;
-  for (const [k, id] of [["parking", "f-parking"], ["ideal", "f-ideal"], ["borderline", "f-borderline"], ["stretch", "f-stretch"]]) {
-    if (typeof prefs[k] === "boolean") $(id).checked = prefs[k];
+  for (const [id, [key, def]] of Object.entries(OPTIONS)) {
+    $(id).checked = typeof prefs[key] === "boolean" ? prefs[key] : def;
   }
   if (Array.isArray(prefs.lines) && prefs.lines.length) activeLines = new Set(prefs.lines);
+  if (Array.isArray(prefs.bands)) activeBands = new Set(prefs.bands.filter((b) => b in PRICE_BANDS));
+  syncPriceChips();
 }
 
 async function init() {

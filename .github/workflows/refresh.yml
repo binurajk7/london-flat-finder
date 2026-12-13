@@ -3,6 +3,7 @@ name: Daily refresh
 on:
   schedule:
     - cron: "0 7 * * *"   # 07:00 UTC = 07:00 UK in winter (08:00 in summer)
+    - cron: "30 13 * * *" # backup run: GitHub sometimes skips scheduled runs
   workflow_dispatch:       # "Run workflow" button for a manual refresh
   push:
     branches: [main]

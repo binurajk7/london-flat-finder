@@ -15,7 +15,7 @@
 <header class="top">
   <div class="brand">
     <h1>London Flat Finder</h1>
-    <p class="sub">1-bed furnished · ≤15 min walk · one train ≤30 min to <strong>London Bridge</strong> · move in before 10 Jan</p>
+    <p class="sub">1-bed furnished (+ 2-bed under £2,200) · ≤15 min walk · one train ≤30 min to <strong>London Bridge</strong> · move in before 10 Jan</p>
   </div>
   <div id="status" class="status">Loading…</div>
 </header>
@@ -41,14 +41,32 @@
       <button id="v-map" type="button">Map</button>
     </div>
   </div>
-  <div class="row chips" id="lineChips"></div>
-  <div class="row toggles">
-    <label><input type="checkbox" id="f-parking"> 🅿 Parking only</label>
-    <label><input type="checkbox" id="f-ideal"> ≤ £1,800 only</label>
-    <label><input type="checkbox" id="f-borderline" checked> Show borderline</label>
-    <label class="stretch"><input type="checkbox" id="f-stretch"> Stretch budget £2,000–2,100</label>
-    <label><input type="checkbox" id="f-starred"> ★ Shortlist only</label>
-    <label><input type="checkbox" id="f-hidden"> Show hidden</label>
+  <div class="row filters">
+    <div class="group" role="group" aria-label="Price">
+      <span class="group-label">Price</span>
+      <div class="chips" id="priceChips">
+        <button type="button" data-price="lt1500" aria-pressed="true">Under £1,500</button>
+        <button type="button" data-price="1500-1750" aria-pressed="true">£1,500–1,750</button>
+        <button type="button" data-price="1750-2000" aria-pressed="true">£1,750–2,000</button>
+        <button type="button" data-price="gt2000" aria-pressed="false">Over £2,000</button>
+      </div>
+    </div>
+    <div class="group" role="group" aria-label="Lines">
+      <span class="group-label">Lines</span>
+      <div class="chips" id="lineChips"></div>
+    </div>
+    <details class="more" id="more">
+      <summary>More options <span class="badge" id="moreBadge" hidden></span></summary>
+      <div class="menu">
+        <label><input type="checkbox" id="f-parking"> <span><b>Parking only</b><small>Only listings that mention parking</small></span></label>
+        <label><input type="checkbox" id="f-twobed" checked> <span><b>Include 2-bed flats</b><small>2-bed flats under £2,200, highlighted in purple</small></span></label>
+        <label><input type="checkbox" id="f-borderline" checked> <span><b>Include borderline</b><small>Studios, move-in date unknown, part-furnished</small></span></label>
+        <hr>
+        <label><input type="checkbox" id="f-starred"> <span><b>Shortlisted only</b><small>Just the ones you starred</small></span></label>
+        <label><input type="checkbox" id="f-hidestarred"> <span><b>Hide shortlisted</b><small>Focus on ones you haven't reviewed</small></span></label>
+        <label><input type="checkbox" id="f-hidden"> <span><b>Include hidden</b><small>Bring back listings you hid</small></span></label>
+      </div>
+    </details>
   </div>
 </section>
 
