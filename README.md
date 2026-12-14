@@ -24,3 +24,7 @@ A personal page that lists Rightmove rentals matching one set of criteria. It re
 - **Manual refresh:** GitHub → Actions → *Daily refresh* → *Run workflow*.
 - **Different lines or train time limit:** edit `LINES` / `MAX_TRAIN_MIN` in `scripts/build_stations.py`, then run `python3 scripts/build_stations.py`.
 - **Local test:** `python3 scraper/run.py --limit 5`, then `python3 -m http.server` and open http://localhost:8000.
+
+## Working on it with Claude Code
+
+See `CLAUDE.md` for the full context (criteria, how it works, where to tweak, known gotchas). It is read automatically when you open Claude Code in this folder.
