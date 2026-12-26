@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:57:31+00:00",
+ "generated_at": "2026-12-26T18:17:45+00:00",
  "criteria": {
   "max_price": 2000,
   "stretch_price": 2100,
@@ -13,8 +13,8 @@
    "ok": true,
    "stations_searched": 127,
    "stations_failed": 0,
-   "raw_results": 4164,
-   "kept": 1298
+   "raw_results": 4171,
+   "kept": 1300
   },
   "zoopla": {
    "ok": false,
@@ -1898,7 +1898,7 @@
    "price_display": "£1,875 pcm",
    "beds": 1,
    "type": "Flat",
-   "summary": "I'm renting out my bright and spacious one-bedroom flat with a private balcony, situated in a peaceful residential development just 7 minutes walk from Canada Water station.Located on the first f... ** Property Reference: 3140159 **",
+   "summary": "We are renting out bright and spacious one-bedroom flat with a private balcony, situated in a peaceful residential development just 7 minutes walk from Canada Water station.Located on the first f... ** Property Reference: 3140159 **",
    "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/403499cf2/96525186/403499cf2a4c8ff4d934c6ce558444cf_max_476x317.jpeg",
    "agent": "OpenRent, London",
    "available": "2027-01-06",
@@ -2152,7 +2152,7 @@
    "beds": 0,
    "type": "Studio",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. With an ideal secluded location close to Southwark Park and local transport links, this beautifully presented studio flat offers spacious and bright accommodation.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/311ce158e/96451173/311ce158ec51ff94ca816400d5f2c137_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d2bb7c816/96451173/d2bb7c81696b0c74c51c929e017eb695_max_476x317.jpeg",
    "agent": "Foxtons, London Bridge",
    "available": null,
    "furnish": "Furnished",
@@ -4471,6 +4471,53 @@
    "status": "active"
   },
   {
+   "id": "rm-158512214",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/158512214",
+   "address": "New Cross Road, London, SE14",
+   "lat": 51.474951,
+   "lon": -0.04665,
+   "price_pcm": 1600,
+   "price_display": "£1,600 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "Lovely one bedroom flat, located in the highly sought-after New Cross area, offers ample space throughout, spacious open plan kitchen / lounge area, spacious bedroom, shower suite. Available early January 2027 EPC Rating D Lewisham Council Tax Band: B",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22d79cb1c/158512214/22d79cb1c86e94d1d60e0b5d9b044a40_max_476x317.jpeg",
+   "agent": "Winkworth, New Cross",
+   "available": "2027-01-06",
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "New Cross Gate",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 7,
+     "train_min": 10,
+     "total_min": 17
+    },
+    {
+     "name": "Queens Road Peckham",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 12,
+     "train_min": 9,
+     "total_min": 21
+    }
+   ],
+   "listed_at": "2025-02-20T15:42:16Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnished or unfurnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
+  },
+  {
    "id": "rm-96055947",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96055947",
@@ -4680,6 +4727,61 @@
    "previous_price": 2100
   },
   {
+   "id": "rm-96152724",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96152724",
+   "address": "Fusion Apartments, Moulding Lane, London, SE14",
+   "lat": 51.481869,
+   "lon": -0.03554,
+   "price_pcm": 1900,
+   "price_display": "£1,900 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "Discover vibrant Deptford living in this stylish one-bedroom apartment at Deptford Foundry! Featuring floor-to-ceiling windows, sleek Siemens-equipped kitchen and balcony. Enjoy landscaped communal gardens and fantastic transport links to Central London and Canary Wharf.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22b7b3376/96152724/22b7b3376e447285ea52ec6c7dde22f1_max_476x317.jpeg",
+   "agent": "Regent Letting and Property Management, South London and Home Counties",
+   "available": "2026-11-18",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "New Cross",
+     "lines": [
+      "southeastern"
+     ],
+     "walk_min": 10,
+     "train_min": 6,
+     "total_min": 16
+    },
+    {
+     "name": "Deptford",
+     "lines": [
+      "southeastern",
+      "thameslink"
+     ],
+     "walk_min": 11,
+     "train_min": 7,
+     "total_min": 18
+    },
+    {
+     "name": "New Cross Gate",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 13,
+     "train_min": 10,
+     "total_min": 23
+    }
+   ],
+   "listed_at": "2026-12-04T13:37:25Z",
+   "update_reason": "price_reduced",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
+  },
+  {
    "id": "rm-96518724",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96518724",
@@ -4713,53 +4815,6 @@
    "borderline": [],
    "stretch": false,
    "first_seen": "2026-12-16T17:47:10+00:00",
-   "status": "active"
-  },
-  {
-   "id": "rm-158512214",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/158512214",
-   "address": "New Cross Road, London, SE14",
-   "lat": 51.474951,
-   "lon": -0.04665,
-   "price_pcm": 1600,
-   "price_display": "£1,600 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "Lovely one bedroom flat, located in the highly sought-after New Cross area, offers ample space throughout, spacious open plan kitchen / lounge area, spacious bedroom, shower suite. Available early January 2027 EPC Rating D Lewisham Council Tax Band: B",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22d79cb1c/158512214/22d79cb1c86e94d1d60e0b5d9b044a40_max_476x317.jpeg",
-   "agent": "Winkworth, New Cross",
-   "available": "2027-01-06",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "New Cross Gate",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 7,
-     "train_min": 10,
-     "total_min": 17
-    },
-    {
-     "name": "Queens Road Peckham",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 12,
-     "train_min": 9,
-     "total_min": 21
-    }
-   ],
-   "listed_at": "2025-02-20T15:42:16Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
    "status": "active"
   },
   {
@@ -4884,7 +4939,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set on the 2nd floor, this 2 bedroom flat boasts well arranged interiors including a large reception room, a separate kitchen and a delightful balcony.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e433beaf2/96228303/e433beaf270721b5cdafb52a4420ef41_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce72fd5f8/96228303/ce72fd5f8a1847a65d98c6f2c18d5b9c_max_476x317.jpeg",
    "agent": "Foxtons, Peckham",
    "available": null,
    "furnish": "Ask agent",
@@ -5027,61 +5082,6 @@
    ],
    "listed_at": "2026-12-07T09:10:03Z",
    "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "active"
-  },
-  {
-   "id": "rm-96152724",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96152724",
-   "address": "Fusion Apartments, Moulding Lane, London, SE14",
-   "lat": 51.481869,
-   "lon": -0.03554,
-   "price_pcm": 1900,
-   "price_display": "£1,900 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "Discover vibrant Deptford living in this stylish one-bedroom apartment at Deptford Foundry! Featuring floor-to-ceiling windows, sleek Siemens-equipped kitchen and balcony. Enjoy landscaped communal gardens and fantastic transport links to Central London and Canary Wharf.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22b7b3376/96152724/22b7b3376e447285ea52ec6c7dde22f1_max_476x317.jpeg",
-   "agent": "Regent Letting and Property Management, South London and Home Counties",
-   "available": "2026-11-18",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "New Cross",
-     "lines": [
-      "southeastern"
-     ],
-     "walk_min": 10,
-     "train_min": 6,
-     "total_min": 16
-    },
-    {
-     "name": "Deptford",
-     "lines": [
-      "southeastern",
-      "thameslink"
-     ],
-     "walk_min": 11,
-     "train_min": 7,
-     "total_min": 18
-    },
-    {
-     "name": "New Cross Gate",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 10,
-     "total_min": 23
-    }
-   ],
-   "listed_at": "2026-12-04T13:37:25Z",
-   "update_reason": "price_reduced",
    "borderline": [],
    "stretch": false,
    "first_seen": "2026-12-12T18:21:20+00:00",
@@ -5700,7 +5700,7 @@
    "beds": 1,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. This cosy 1-bedroom flat is located in Vauxhall and is situated on the ground floor. It consists of a bright reception room, a modern kitchen and a sleek shower room.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5a2fe8ddf/96033219/5a2fe8ddfcf4ac38dc0496f1529537af_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/232a18dc7/96033219/232a18dc7a89be880cb21b01a791233b_max_476x317.jpeg",
    "agent": "Foxtons, Vauxhall",
    "available": null,
    "furnish": "Furnished or unfurnished, landlord is flexible",
@@ -6329,53 +6329,6 @@
    "previous_price": 1800
   },
   {
-   "id": "rm-96372675",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96372675",
-   "address": "Stratford Villas, Camden Square NW1",
-   "lat": 51.543455,
-   "lon": -0.13304,
-   "price_pcm": 1885,
-   "price_display": "£1,885 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "A lovely one double bedroom flat set on the raised ground floor of a Victorian house within the ever-popular Camden Square. The property has a spacious lounge, neutral decor, fully fitted kitchen, high ceilings and plenty of period features.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80a2cd2f/96372675/f80a2cd2f7783f9d011954a59f8105df_max_476x317.jpeg",
-   "agent": "Black Katz, Camden",
-   "available": "2027-01-06",
-   "furnish": "Ask agent",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Camden Town",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 13,
-     "train_min": 16,
-     "total_min": 29
-    },
-    {
-     "name": "Kentish Town",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 15,
-     "train_min": 20,
-     "total_min": 35
-    }
-   ],
-   "listed_at": "2026-12-11T14:22:04Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnishing not stated"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96482250",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96482250",
@@ -6506,6 +6459,53 @@
    "first_seen": "2026-12-12T18:21:20+00:00",
    "status": "active",
    "previous_price": 2100
+  },
+  {
+   "id": "rm-96372675",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96372675",
+   "address": "Stratford Villas, Camden Square NW1",
+   "lat": 51.543455,
+   "lon": -0.13304,
+   "price_pcm": 1885,
+   "price_display": "£1,885 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "A lovely one double bedroom flat set on the raised ground floor of a Victorian house within the ever-popular Camden Square. The property has a spacious lounge, neutral decor, fully fitted kitchen, high ceilings and plenty of period features.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80a2cd2f/96372675/f80a2cd2f7783f9d011954a59f8105df_max_476x317.jpeg",
+   "agent": "Black Katz, Camden",
+   "available": "2027-01-06",
+   "furnish": "Ask agent",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Camden Town",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 13,
+     "train_min": 16,
+     "total_min": 29
+    },
+    {
+     "name": "Kentish Town",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 15,
+     "train_min": 20,
+     "total_min": 35
+    }
+   ],
+   "listed_at": "2026-12-11T14:22:04Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnishing not stated"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
   },
   {
    "id": "rm-96366477",
@@ -14310,7 +14310,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Sitting on the 10th floor of Pitmaston House, this smart 2 bedroom offers a fine living space overlooking Lewisham; featuring a spacious reception with attached external balcony, fitted kitchen and 2 generous bedrooms.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/709f0e5f9/95789532/709f0e5f9186b2c2a1ecc8208f134702_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4b1a1f4cf/95789532/4b1a1f4cf21f2514536012608fabf41c_max_476x317.jpeg",
    "agent": "Foxtons, Greenwich",
    "available": null,
    "furnish": "Part furnished",
@@ -17545,45 +17545,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96603717",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96603717",
-   "address": "Norwood Road, London",
-   "lat": 51.444268,
-   "lon": -0.104638,
-   "price_pcm": 1750,
-   "price_display": "£1,750 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Stylish 1-bedroom flat with direct garden access",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8aa0840eb/96603717/8aa0840eb74b2600542a347858bbd941_max_476x317.jpeg",
-   "agent": "Viewit Real Estate, Covering London",
-   "available": null,
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Tulse Hill",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 8,
-     "train_min": 21,
-     "total_min": 29
-    }
-   ],
-   "listed_at": "2026-12-18T23:06:54Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-19T12:56:35+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96603720",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96603720",
@@ -17613,6 +17574,45 @@
     }
    ],
    "listed_at": "2026-12-18T23:06:56Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnished or unfurnished",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-19T12:56:35+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96603717",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96603717",
+   "address": "Norwood Road, London",
+   "lat": 51.444268,
+   "lon": -0.104638,
+   "price_pcm": 1750,
+   "price_display": "£1,750 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "Stylish 1-bedroom flat with direct garden access",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8aa0840eb/96603717/8aa0840eb74b2600542a347858bbd941_max_476x317.jpeg",
+   "agent": "Viewit Real Estate, Covering London",
+   "available": null,
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Tulse Hill",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 8,
+     "train_min": 21,
+     "total_min": 29
+    }
+   ],
+   "listed_at": "2026-12-18T23:06:54Z",
    "update_reason": "new",
    "borderline": [
     "Furnished or unfurnished",
@@ -19703,7 +19703,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "LONG LET. On the Greenwich Peninsula, this lovely 1 bedroom flat offers a great living space; featuring an open-plan reception/kitchen, attached balcony, large bedrooms and modern bathroom(s), all within a private development.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cff45eafa/95993499/cff45eafadf68d6a23def63c9323c703_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/91569d4ad/95993499/91569d4ad23316f3d3e1290bae0be54b_max_476x317.jpeg",
    "agent": "Foxtons, Greenwich",
    "available": null,
    "furnish": "Part furnished",
@@ -22719,6 +22719,42 @@
    "status": "active"
   },
   {
+   "id": "rm-96089010",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96089010",
+   "address": "Hornsey Road, Archway",
+   "lat": 51.56903,
+   "lon": -0.1241,
+   "price_pcm": 1900,
+   "price_display": "£1,900 pcm",
+   "beds": 2,
+   "type": "Flat",
+   "summary": "Two-bedroom Hornsey Road flat with a spacious open-plan reception and kitchen, a built-in wardrobe and easy access to Archway Station and Crouch Hill Station.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/871464dca/96089010/871464dca00e3446c9bfc5c4e298e7af_max_476x317.png",
+   "agent": "Ariston Property, London",
+   "available": "2026-12-22",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Archway",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 13,
+     "train_min": 23,
+     "total_min": 36
+    }
+   ],
+   "listed_at": "2026-12-02T16:12:55Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-13T19:30:26+00:00",
+   "status": "active"
+  },
+  {
    "id": "rm-96338082",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96338082",
@@ -22864,42 +22900,6 @@
    "borderline": [],
    "stretch": false,
    "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "active"
-  },
-  {
-   "id": "rm-96089010",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96089010",
-   "address": "Hornsey Road, Archway",
-   "lat": 51.56903,
-   "lon": -0.1241,
-   "price_pcm": 1900,
-   "price_display": "£1,900 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "Two-bedroom Hornsey Road flat with a spacious open-plan reception and kitchen, a built-in wardrobe and easy access to Archway Station and Crouch Hill Station.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/871464dca/96089010/871464dca00e3446c9bfc5c4e298e7af_max_476x317.png",
-   "agent": "Ariston Property, London",
-   "available": "2026-12-22",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Archway",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 13,
-     "train_min": 23,
-     "total_min": 36
-    }
-   ],
-   "listed_at": "2026-12-02T16:12:55Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
    "status": "active"
   },
   {
@@ -24606,45 +24606,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96683607",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96683607",
-   "address": "Romford Road, Stratford, Newham, London",
-   "lat": 51.541144,
-   "lon": 0.004552,
-   "price_pcm": 1575,
-   "price_display": "£1,575 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "| Fully Furnished | Amazing Amenities Spaces | Private Gardens | Gated Community | Zone 2 Location | On-Site Management Team | Resident App",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b86cb16c/96683607/8b86cb16ca2e5b373fec250b6564bbeb_max_476x317.jpeg",
-   "agent": "City Living, Nationwide",
-   "available": null,
-   "furnish": "Furnished (per description)",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Stratford",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 9,
-     "train_min": 17,
-     "total_min": 26
-    }
-   ],
-   "listed_at": "2026-12-23T10:42:40Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-23T14:39:08+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96708588",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96708588",
@@ -24681,6 +24642,45 @@
    ],
    "stretch": false,
    "first_seen": "2026-12-24T14:38:45+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96683607",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96683607",
+   "address": "Romford Road, Stratford, Newham, London",
+   "lat": 51.541144,
+   "lon": 0.004552,
+   "price_pcm": 1575,
+   "price_display": "£1,575 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "| Fully Furnished | Amazing Amenities Spaces | Private Gardens | Gated Community | Zone 2 Location | On-Site Management Team | Resident App",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b86cb16c/96683607/8b86cb16ca2e5b373fec250b6564bbeb_max_476x317.jpeg",
+   "agent": "City Living, Nationwide",
+   "available": null,
+   "furnish": "Furnished (per description)",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Stratford",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 9,
+     "train_min": 17,
+     "total_min": 26
+    }
+   ],
+   "listed_at": "2026-12-23T10:42:40Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-23T14:39:08+00:00",
    "status": "active"
   },
   {
@@ -24933,53 +24933,6 @@
    "status": "active"
   },
   {
-   "id": "rm-95555964",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95555964",
-   "address": "Finchley Road, London",
-   "lat": 51.53749,
-   "lon": -0.17552,
-   "price_pcm": 1800,
-   "price_display": "£1,800 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "A bright and well presented studio apartment, with off-road parking, on fifth floor (with a lift) of this popular Portered block just a few minutes walk from St Johns Wood Station (Jubilee Line) and High Street. This furnished apartment is well equipped with large sofa and fold down bed...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063_max_476x317.jpeg",
-   "agent": "The Estate Company, Hampstead",
-   "available": "2027-01-07",
-   "furnish": "Furnished",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "St. John's Wood",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 5,
-     "train_min": 15,
-     "total_min": 20
-    },
-    {
-     "name": "Swiss Cottage",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 11,
-     "train_min": 17,
-     "total_min": 28
-    }
-   ],
-   "listed_at": "2026-11-17T11:22:42Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-94306080",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/94306080",
@@ -25122,6 +25075,53 @@
     }
    ],
    "listed_at": "2026-10-16T12:45:49Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Studio"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95555964",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95555964",
+   "address": "Finchley Road, London",
+   "lat": 51.53749,
+   "lon": -0.17552,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "A bright and well presented studio apartment, with off-road parking, on fifth floor (with a lift) of this popular Portered block just a few minutes walk from St Johns Wood Station (Jubilee Line) and High Street. This furnished apartment is well equipped with large sofa and fold down bed...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063_max_476x317.jpeg",
+   "agent": "The Estate Company, Hampstead",
+   "available": "2027-01-07",
+   "furnish": "Furnished",
+   "parking": true,
+   "parking_note": "Yes",
+   "commute": [
+    {
+     "name": "St. John's Wood",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 5,
+     "train_min": 15,
+     "total_min": 20
+    },
+    {
+     "name": "Swiss Cottage",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 11,
+     "train_min": 17,
+     "total_min": 28
+    }
+   ],
+   "listed_at": "2026-11-17T11:22:42Z",
    "update_reason": "price_reduced",
    "borderline": [
     "Studio"
@@ -26002,7 +26002,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Situated in a sought-after mews style development, this lovely 2 bedroom flat boasts a well proportioned living space with neutral décor, and a great location close to Balham High Road.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3009e420c/96499188/3009e420cd79e12aa3d2dd4b3c12f63c_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d4810d162/96499188/d4810d162f1185f33dd0886cabaf3e2b_max_476x317.jpeg",
    "agent": "Foxtons, Balham",
    "available": null,
    "furnish": "Furnished",
@@ -26086,53 +26086,6 @@
    "previous_price": 1750
   },
   {
-   "id": "rm-96231576",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96231576",
-   "address": "Cavendish Road, London",
-   "lat": 51.445816,
-   "lon": -0.145622,
-   "price_pcm": 2200,
-   "price_display": "£2,200 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "Nestled on the charming Cavendish Road in London, this delightful first-floor flat offers a perfect blend of comfort and convenience. Spanning an inviting 571 square feet, the property features two well-proportioned bedrooms, making it an ideal choice for couples, small families, or professionals...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/729028d40/96231576/729028d40f8e3d51b185776c5eb5a4e2_max_476x317.png",
-   "agent": "Daniel Ford, Kings Cross",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Balham",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 9,
-     "train_min": 18,
-     "total_min": 27
-    },
-    {
-     "name": "Clapham South",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 12,
-     "train_min": 17,
-     "total_min": 29
-    }
-   ],
-   "listed_at": "2026-12-07T22:43:03Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-95963316",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95963316",
@@ -26178,6 +26131,53 @@
    ],
    "stretch": false,
    "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96231576",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96231576",
+   "address": "Cavendish Road, London",
+   "lat": 51.445816,
+   "lon": -0.145622,
+   "price_pcm": 2200,
+   "price_display": "£2,200 pcm",
+   "beds": 2,
+   "type": "Flat",
+   "summary": "Nestled on the charming Cavendish Road in London, this delightful first-floor flat offers a perfect blend of comfort and convenience. Spanning an inviting 571 square feet, the property features two well-proportioned bedrooms, making it an ideal choice for couples, small families, or professionals...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/729028d40/96231576/729028d40f8e3d51b185776c5eb5a4e2_max_476x317.png",
+   "agent": "Daniel Ford, Kings Cross",
+   "available": null,
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Balham",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 9,
+     "train_min": 18,
+     "total_min": 27
+    },
+    {
+     "name": "Clapham South",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 12,
+     "train_min": 17,
+     "total_min": 29
+    }
+   ],
+   "listed_at": "2026-12-07T22:43:03Z",
+   "update_reason": "new",
+   "borderline": [
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-13T19:30:26+00:00",
    "status": "active"
   },
   {
@@ -26358,6 +26358,44 @@
    ],
    "stretch": true,
    "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96523848",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96523848",
+   "address": "Christchurch Road, Streatham, SW2",
+   "lat": 51.440278,
+   "lon": -0.109825,
+   "price_pcm": 2000,
+   "price_display": "£2,000 pcm",
+   "beds": 2,
+   "type": "Apartment",
+   "summary": "Two Bedroom Flat with Off Street Parking - SW2",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c9710d3c2/96523848/c9710d3c2ac47fa783ae25c8b8fb71ce_max_476x317.jpeg",
+   "agent": "Concept Estate Agents, London",
+   "available": "2026-12-19",
+   "furnish": "Part furnished",
+   "parking": true,
+   "parking_note": "Yes",
+   "commute": [
+    {
+     "name": "Tulse Hill",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 5,
+     "train_min": 21,
+     "total_min": 26
+    }
+   ],
+   "listed_at": "2026-12-16T12:52:00Z",
+   "update_reason": "new",
+   "borderline": [
+    "Part furnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-16T17:47:10+00:00",
    "status": "active"
   },
   {
@@ -26717,44 +26755,6 @@
    ],
    "stretch": false,
    "first_seen": "2026-12-18T18:19:32+00:00",
-   "status": "active"
-  },
-  {
-   "id": "rm-96523848",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96523848",
-   "address": "Christchurch Road, Streatham, SW2",
-   "lat": 51.440278,
-   "lon": -0.109825,
-   "price_pcm": 2000,
-   "price_display": "£2,000 pcm",
-   "beds": 2,
-   "type": "Apartment",
-   "summary": "Two Bedroom Flat with Off Street Parking - SW2",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c9710d3c2/96523848/c9710d3c2ac47fa783ae25c8b8fb71ce_max_476x317.jpeg",
-   "agent": "Concept Estate Agents, London",
-   "available": "2026-12-19",
-   "furnish": "Part furnished",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "Tulse Hill",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 5,
-     "train_min": 21,
-     "total_min": 26
-    }
-   ],
-   "listed_at": "2026-12-16T12:52:00Z",
-   "update_reason": "new",
-   "borderline": [
-    "Part furnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-16T17:47:10+00:00",
    "status": "active"
   },
   {
@@ -27311,7 +27311,7 @@
    "beds": 0,
    "type": "Studio",
    "summary": "LONG LET. Ideally situated in Hampstead moments from a wide range of amenities, this exceptionally bright and stylish 1 bedroom flat is beautifully presented and has been refurbished to a high standard.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5d5d5aa5c/96444336/5d5d5aa5c64c7f3e9071bf600460c520_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9b8baa8c0/96444336/9b8baa8c0088b2799e2901b6f0c07259_max_476x317.jpeg",
    "agent": "Foxtons, Hampstead",
    "available": null,
    "furnish": "Part furnished",
@@ -28454,54 +28454,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96673983",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96673983",
-   "address": "West End Lane, West Hampstead, NW6",
-   "lat": 51.550499,
-   "lon": -0.19127,
-   "price_pcm": 1699,
-   "price_display": "£1,699 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "A new development of 10 studios nearing completion ranging from £1500-£1900 per calendar month including all bills except electricity. Be quick to reserve yours before completion. Located only a 3-minute walk to West Hampstead Tube, Overground and Thameslink stations. This particular ...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8da782ad5/96673983/8da782ad516f67f879d81e5d64edb54b_max_476x317.jpeg",
-   "agent": "Nissen Estates Ltd, London",
-   "available": "2027-01-08",
-   "furnish": "Ask agent",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "West Hampstead",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 7,
-     "train_min": 19,
-     "total_min": 26
-    },
-    {
-     "name": "Finchley Road",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 14,
-     "train_min": 18,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-22T19:16:10Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Furnishing not stated"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-22T19:59:41+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-95307675",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95307675",
@@ -28547,6 +28499,54 @@
    ],
    "stretch": false,
    "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96673983",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96673983",
+   "address": "West End Lane, West Hampstead, NW6",
+   "lat": 51.550499,
+   "lon": -0.19127,
+   "price_pcm": 1699,
+   "price_display": "£1,699 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "A new development of 10 studios nearing completion ranging from £1500-£1900 per calendar month including all bills except electricity. Be quick to reserve yours before completion. Located only a 3-minute walk to West Hampstead Tube, Overground and Thameslink stations. This particular ...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8da782ad5/96673983/8da782ad516f67f879d81e5d64edb54b_max_476x317.jpeg",
+   "agent": "Nissen Estates Ltd, London",
+   "available": "2027-01-08",
+   "furnish": "Ask agent",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "West Hampstead",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 7,
+     "train_min": 19,
+     "total_min": 26
+    },
+    {
+     "name": "Finchley Road",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 14,
+     "train_min": 18,
+     "total_min": 32
+    }
+   ],
+   "listed_at": "2026-12-22T19:16:10Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Furnishing not stated"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-22T19:59:41+00:00",
    "status": "active"
   },
   {
@@ -28847,7 +28847,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. 2 bedroom ground floor flat set-within a lovely residential area offers a open-plan kitchen and reception room, good-sized bedrooms and a large rear Garden.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8600689de/95711667/8600689def946978ace32a2ecccf41c1_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0a90735ab/95711667/0a90735ab4b168e52b3fb9b9d0d18004_max_476x317.jpeg",
    "agent": "Foxtons, Blackheath",
    "available": null,
    "furnish": "Part furnished",
@@ -29434,42 +29434,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96711627",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96711627",
-   "address": "23 Henley Cross, London, SE3",
-   "lat": 51.462282,
-   "lon": 0.028131,
-   "price_pcm": 1700,
-   "price_display": "£1,700 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "Furnished 1-bedroom apartment at Kidbrooke Village, just steps from Kidbrooke Station (TfL Zone 3). Enjoy a private balcony, concierge service, residents’ gym, and a dedicated property manager. Pet-friendly living in a modern development with excellent transport links and green open spaces....",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8ff1fcb8e/96711627/8ff1fcb8ee4dedcd9d37526d3e007d40_max_476x317.jpeg",
-   "agent": "Folio London, London",
-   "available": "2027-01-02",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Kidbrooke",
-     "lines": [
-      "southeastern"
-     ],
-     "walk_min": 1,
-     "train_min": 18,
-     "total_min": 19
-    }
-   ],
-   "listed_at": "2026-12-24T10:42:20Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-24T14:38:45+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96671634",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96671634",
@@ -29503,6 +29467,42 @@
    "borderline": [],
    "stretch": false,
    "first_seen": "2026-12-22T19:59:41+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96711627",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96711627",
+   "address": "23 Henley Cross, London, SE3",
+   "lat": 51.462282,
+   "lon": 0.028131,
+   "price_pcm": 1700,
+   "price_display": "£1,700 pcm",
+   "beds": 1,
+   "type": "Apartment",
+   "summary": "Furnished 1-bedroom apartment at Kidbrooke Village, just steps from Kidbrooke Station (TfL Zone 3). Enjoy a private balcony, concierge service, residents’ gym, and a dedicated property manager. Pet-friendly living in a modern development with excellent transport links and green open spaces....",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8ff1fcb8e/96711627/8ff1fcb8ee4dedcd9d37526d3e007d40_max_476x317.jpeg",
+   "agent": "Folio London, London",
+   "available": "2027-01-02",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Kidbrooke",
+     "lines": [
+      "southeastern"
+     ],
+     "walk_min": 1,
+     "train_min": 18,
+     "total_min": 19
+    }
+   ],
+   "listed_at": "2026-12-24T10:42:20Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-24T14:38:45+00:00",
    "status": "active"
   },
   {
@@ -30059,7 +30059,7 @@
    "beds": 0,
    "type": "Studio",
    "summary": "LONG LET. A first floor studio flat offering an open-plan reception/kitchen and separate shower room, set within an period conversion close to West Hampstead's amenities and transport links.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e1a8d4572/96510924/e1a8d45728b98f6cd47151036b8e81cd_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/946c46a91/96510924/946c46a91e9c9a6e672dde6f05889699_max_476x317.jpeg",
    "agent": "Foxtons, Hampstead",
    "available": null,
    "furnish": "Ask agent",
@@ -30696,7 +30696,7 @@
    "beds": 1,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Situated on the ground floor, this delightful 1 bedroom flat boasts a bright and airy reception room with access to the private garden, well proportioned bedroom and a separate modern kitchen.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f67ec0103/94842543/f67ec01033e186aa5b73cc01b1d08ea9_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/31bb5fa0c/94842543/31bb5fa0c8c50e3cffaadb7f772346c7_max_476x317.jpeg",
    "agent": "Foxtons, Streatham",
    "available": null,
    "furnish": "Furnished or unfurnished, landlord is flexible",
@@ -32370,6 +32370,60 @@
    "status": "active"
   },
   {
+   "id": "rm-96485673",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96485673",
+   "address": "Orchard Grove/Anerley",
+   "lat": 51.4166,
+   "lon": -0.0685,
+   "price_pcm": 1250,
+   "price_display": "£1,250 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "Propertyworld proudly presents this gorgeous first floor, modern build, studio apartment, to the rental market. Forming part of a prestigious, residential, cul-de-sac development, this is a great studio located literally 200 yards from Crystal Palace Park. Situated on the first floor of a mod...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/534b2e63f/96485673/534b2e63ffa50f23992a143814bfc3ca_max_476x317.jpeg",
+   "agent": "Property World Penge, London - Lettings",
+   "available": "2027-01-09",
+   "furnish": "Furnished",
+   "parking": true,
+   "parking_note": "Yes",
+   "commute": [
+    {
+     "name": "Penge West",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 8,
+     "train_min": 21,
+     "total_min": 29
+    },
+    {
+     "name": "Crystal Palace",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 5,
+     "train_min": 26,
+     "total_min": 31
+    },
+    {
+     "name": "Anerley",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 8,
+     "train_min": 23,
+     "total_min": 31
+    }
+   ],
+   "listed_at": "2026-12-15T11:51:21Z",
+   "update_reason": "new",
+   "borderline": [],
+   "stretch": false,
+   "first_seen": "2026-12-16T02:48:09+00:00",
+   "status": "active"
+  },
+  {
    "id": "rm-90624174",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/90624174",
@@ -32502,60 +32556,6 @@
     }
    ],
    "listed_at": "2026-12-15T13:36:25Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-16T02:48:09+00:00",
-   "status": "active"
-  },
-  {
-   "id": "rm-96485673",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96485673",
-   "address": "Orchard Grove/Anerley",
-   "lat": 51.4166,
-   "lon": -0.0685,
-   "price_pcm": 1250,
-   "price_display": "£1,250 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Propertyworld proudly presents this gorgeous first floor, modern build, studio apartment, to the rental market. Forming part of a prestigious, residential, cul-de-sac development, this is a great studio located literally 200 yards from Crystal Palace Park. Situated on the first floor of a mod...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/534b2e63f/96485673/534b2e63ffa50f23992a143814bfc3ca_max_476x317.jpeg",
-   "agent": "Property World Penge, London - Lettings",
-   "available": "2027-01-09",
-   "furnish": "Furnished",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "Penge West",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 8,
-     "train_min": 21,
-     "total_min": 29
-    },
-    {
-     "name": "Crystal Palace",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 5,
-     "train_min": 26,
-     "total_min": 31
-    },
-    {
-     "name": "Anerley",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 8,
-     "train_min": 23,
-     "total_min": 31
-    }
-   ],
-   "listed_at": "2026-12-15T11:51:21Z",
    "update_reason": "new",
    "borderline": [],
    "stretch": false,
@@ -34170,7 +34170,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Situated on a quiet residential road, within a period conversion, this lovely split-level 1st and 2nd floor 2 bedroom flat offers beautiful wooden flooring, ample and modern living throughout with smart fittings.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/47da6e181/95052726/47da6e181567b4ecf017983a583e5c81_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1f0b590a4/95052726/1f0b590a4251eaf4333d9afce8aff078_max_476x317.jpeg",
    "agent": "Foxtons, Tooting",
    "available": null,
    "furnish": "Ask agent",
@@ -34246,54 +34246,6 @@
    "status": "active"
   },
   {
-   "id": "rm-95052720",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95052720",
-   "address": "Totterdown Street, Tooting, London, SW17",
-   "lat": 51.42869,
-   "lon": -0.16469,
-   "price_pcm": 2100,
-   "price_display": "£2,100 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set just moments from the amenities of Tooting Broadway, this lovely 1 bedroom flat boasts bright and airy accommodation, very spacious rooms featuring 1 front and 1 rear balcony.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/923abae89/95052720/923abae8967072edbffeddacb43b0635_max_476x317.jpeg",
-   "agent": "Foxtons, Tooting",
-   "available": null,
-   "furnish": "Part furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Tooting Broadway",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 4,
-     "train_min": 22,
-     "total_min": 26
-    },
-    {
-     "name": "Tooting Bec",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 13,
-     "train_min": 20,
-     "total_min": 33
-    }
-   ],
-   "listed_at": "2026-11-03T12:32:09Z",
-   "update_reason": "new",
-   "borderline": [
-    "Part furnished",
-    "Move-in date: ask agent"
-   ],
-   "stretch": true,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-95052717",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95052717",
@@ -34332,6 +34284,54 @@
     }
    ],
    "listed_at": "2026-11-03T12:32:06Z",
+   "update_reason": "new",
+   "borderline": [
+    "Part furnished",
+    "Move-in date: ask agent"
+   ],
+   "stretch": true,
+   "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-95052720",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/95052720",
+   "address": "Totterdown Street, Tooting, London, SW17",
+   "lat": 51.42869,
+   "lon": -0.16469,
+   "price_pcm": 2100,
+   "price_display": "£2,100 pcm",
+   "beds": 1,
+   "type": "Flat",
+   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set just moments from the amenities of Tooting Broadway, this lovely 1 bedroom flat boasts bright and airy accommodation, very spacious rooms featuring 1 front and 1 rear balcony.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/923abae89/95052720/923abae8967072edbffeddacb43b0635_max_476x317.jpeg",
+   "agent": "Foxtons, Tooting",
+   "available": null,
+   "furnish": "Part furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Tooting Broadway",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 4,
+     "train_min": 22,
+     "total_min": 26
+    },
+    {
+     "name": "Tooting Bec",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 13,
+     "train_min": 20,
+     "total_min": 33
+    }
+   ],
+   "listed_at": "2026-11-03T12:32:09Z",
    "update_reason": "new",
    "borderline": [
     "Part furnished",
@@ -35117,7 +35117,7 @@
    "beds": 1,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. A spacious and superbly presented 1 bedroom flat that is beautifully presented throughout with open-plan living space and an excellent location close to the amenities and transport links of Streatham High Road.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/99ee4eaaa/95499930/99ee4eaaa706c39bcb88f24a5779fddd_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ae082a498/95499930/ae082a498990b34bc8d590a337e2cd9a_max_476x317.jpeg",
    "agent": "Foxtons, Streatham",
    "available": null,
    "furnish": "Ask agent",
@@ -35948,44 +35948,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96549072",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96549072",
-   "address": "Brondesbury Park, London, NW6 7AX",
-   "lat": 51.545864,
-   "lon": -0.220468,
-   "price_pcm": 1760,
-   "price_display": "£1,760 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Free Fortnightly Cleaning |Beautiful Landscaped gardens | Complimentary 100Mbps Wi-Fi | Terraces| 24/7 Concierge & Security | Exclusive Resident Lounge & Events",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/05ff64fba/96549072/05ff64fbae43d6cabf9cc43dbdbbf499_max_476x317.png",
-   "agent": "HybridHaus, London",
-   "available": "2026-12-17",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Willesden Green",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 6,
-     "train_min": 24,
-     "total_min": 30
-    }
-   ],
-   "listed_at": "2026-12-17T10:35:03Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-17T13:58:46+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96549096",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96549096",
@@ -36015,6 +35977,44 @@
     }
    ],
    "listed_at": "2026-12-17T10:35:24Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-17T13:58:46+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96549072",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96549072",
+   "address": "Brondesbury Park, London, NW6 7AX",
+   "lat": 51.545864,
+   "lon": -0.220468,
+   "price_pcm": 1760,
+   "price_display": "£1,760 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "Free Fortnightly Cleaning |Beautiful Landscaped gardens | Complimentary 100Mbps Wi-Fi | Terraces| 24/7 Concierge & Security | Exclusive Resident Lounge & Events",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/05ff64fba/96549072/05ff64fbae43d6cabf9cc43dbdbbf499_max_476x317.png",
+   "agent": "HybridHaus, London",
+   "available": "2026-12-17",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Willesden Green",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 6,
+     "train_min": 24,
+     "total_min": 30
+    }
+   ],
+   "listed_at": "2026-12-17T10:35:03Z",
    "update_reason": "new",
    "borderline": [
     "Studio"
@@ -36141,45 +36141,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96487680",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96487680",
-   "address": "Dean Road, London",
-   "lat": 51.548732,
-   "lon": -0.223388,
-   "price_pcm": 1650,
-   "price_display": "£1,650 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Empire Estates are pleased to present this spacious studio flat available to rent on Dean Road, in the popular residential area of Willesden Green. The property offers generously sized accommodation and comprises a large open-plan living and sleeping area, a separate fitted kitchen and a separate...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61c7647ad/96487680/61c7647ad79e3b336e407ce1cfffbf37_max_476x317.jpeg",
-   "agent": "Empire Estates, North West London",
-   "available": "2026-12-15",
-   "furnish": "Part furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Willesden Green",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 24,
-     "total_min": 26
-    }
-   ],
-   "listed_at": "2026-12-15T16:56:27Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Part furnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-16T02:48:09+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96501312",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96501312",
@@ -36209,6 +36170,45 @@
     }
    ],
    "listed_at": "2026-12-15T16:56:29Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Part furnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-16T02:48:09+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96487680",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96487680",
+   "address": "Dean Road, London",
+   "lat": 51.548732,
+   "lon": -0.223388,
+   "price_pcm": 1650,
+   "price_display": "£1,650 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "Empire Estates are pleased to present this spacious studio flat available to rent on Dean Road, in the popular residential area of Willesden Green. The property offers generously sized accommodation and comprises a large open-plan living and sleeping area, a separate fitted kitchen and a separate...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61c7647ad/96487680/61c7647ad79e3b336e407ce1cfffbf37_max_476x317.jpeg",
+   "agent": "Empire Estates, North West London",
+   "available": "2026-12-15",
+   "furnish": "Part furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Willesden Green",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 2,
+     "train_min": 24,
+     "total_min": 26
+    }
+   ],
+   "listed_at": "2026-12-15T16:56:27Z",
    "update_reason": "new",
    "borderline": [
     "Studio",
@@ -37551,7 +37551,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "LONG LET. Situated on the third floor, this wonderful 2 bedroom flat boasts newly refurbished interior, bright reception room with modern open-plan kitchen, sizable double bedroom with contemporary bathroom.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/49c5a062b/93767814/49c5a062b787e39569710d2f792b6a7a_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33cded1c8/93767814/33cded1c81b82594de9c04d2af5ea7af_max_476x317.jpeg",
    "agent": "Foxtons, Bromley",
    "available": null,
    "furnish": "Ask agent",
@@ -39795,7 +39795,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. This Spacious 2 bedroom 1st floor flat boast a bright open plan reception room with views of Canary Wharf, 2 well proportioned bedrooms one of which features an en-suite shower room.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/41cebb674/95426379/41cebb674494992e2c5bb0b9d94c1af7_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ceff9d1fe/95426379/ceff9d1fe4e49fca19d8149cd874506f_max_476x317.jpeg",
    "agent": "Foxtons, Woolwich",
    "available": null,
    "furnish": "Part furnished",
@@ -44552,55 +44552,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96709773",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96709773",
-   "address": "Aviator Drive, Brent Cross, London, NW2",
-   "lat": 51.57073,
-   "lon": -0.22186,
-   "price_pcm": 2093,
-   "price_display": "£2,093 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "LONG LET. 50% OFF FIRST 3 MONTHS RENT. This brand new development benefits from floor-to-ceiling windows, impressive storage space, fully equipped high-end kitchen, plush modern furniture suites and more.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2ec9717eb/96709773/2ec9717ebaef522dd9becb61f0d50666_max_476x317.jpeg",
-   "agent": "Foxtons, London",
-   "available": null,
-   "furnish": "Ask agent",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Brent Cross West",
-     "lines": [
-      "thameslink"
-     ],
-     "walk_min": 6,
-     "train_min": 29,
-     "total_min": 35
-    },
-    {
-     "name": "Brent Cross",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 14,
-     "train_min": 29,
-     "total_min": 43
-    }
-   ],
-   "listed_at": "2026-12-24T09:48:29Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Studio",
-    "Furnishing not stated",
-    "Move-in date: ask agent"
-   ],
-   "stretch": true,
-   "first_seen": "2026-12-24T14:38:45+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96653187",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96653187",
@@ -44647,6 +44598,103 @@
    ],
    "stretch": true,
    "first_seen": "2026-12-22T14:48:07+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96790689",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96790689",
+   "address": "The Maple, Aviator Drive, Brent Cross Town, NW2",
+   "lat": 51.570532,
+   "lon": -0.222975,
+   "price_pcm": 2093,
+   "price_display": "£2,093 pcm",
+   "beds": 0,
+   "type": "Apartment",
+   "summary": "Up to 6 weeks rent free* | Beautifully designed Studio Apartment | 24/7 Concierge | State of the art Gym | Work from Home spaces | 25 meter swimming pool | Sauna | Pet Friendly | Super fast broadband and much more! Live Better, Rent Better at The Maple.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7696b043b/96790689/7696b043bdd856f5f65aa58b7be91924_max_476x317.png",
+   "agent": "Related Argent Ltd, The Maple",
+   "available": "2027-01-09",
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": true,
+   "parking_note": "Secure",
+   "commute": [
+    {
+     "name": "Brent Cross West",
+     "lines": [
+      "thameslink"
+     ],
+     "walk_min": 5,
+     "train_min": 29,
+     "total_min": 34
+    },
+    {
+     "name": "Brent Cross",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 15,
+     "train_min": 29,
+     "total_min": 44
+    }
+   ],
+   "listed_at": "2026-12-26T15:34:35Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Furnished or unfurnished"
+   ],
+   "stretch": true,
+   "first_seen": "2026-12-26T18:17:45+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96709773",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96709773",
+   "address": "Aviator Drive, Brent Cross, London, NW2",
+   "lat": 51.57073,
+   "lon": -0.22186,
+   "price_pcm": 2093,
+   "price_display": "£2,093 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "LONG LET. 50% OFF FIRST 3 MONTHS RENT. This brand new development benefits from floor-to-ceiling windows, impressive storage space, fully equipped high-end kitchen, plush modern furniture suites and more.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2ec9717eb/96709773/2ec9717ebaef522dd9becb61f0d50666_max_476x317.jpeg",
+   "agent": "Foxtons, London",
+   "available": null,
+   "furnish": "Ask agent",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Brent Cross West",
+     "lines": [
+      "thameslink"
+     ],
+     "walk_min": 6,
+     "train_min": 29,
+     "total_min": 35
+    },
+    {
+     "name": "Brent Cross",
+     "lines": [
+      "northern"
+     ],
+     "walk_min": 14,
+     "train_min": 29,
+     "total_min": 43
+    }
+   ],
+   "listed_at": "2026-12-24T09:48:29Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Studio",
+    "Furnishing not stated",
+    "Move-in date: ask agent"
+   ],
+   "stretch": true,
+   "first_seen": "2026-12-24T14:38:45+00:00",
    "status": "active"
   },
   {
@@ -46522,23 +46570,23 @@
    "status": "active"
   },
   {
-   "id": "rm-96645726",
+   "id": "rm-96742053",
    "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96645726",
-   "address": "Sydenham Road, Croydon",
-   "lat": 51.380977,
-   "lon": -0.095212,
-   "price_pcm": 1800,
-   "price_display": "£1,800 pcm",
+   "url": "https://www.rightmove.co.uk/properties/96742053",
+   "address": "The Blossoms, Cherry Orchard Rd, CR0 6GE",
+   "lat": 51.37619,
+   "lon": -0.09172,
+   "price_pcm": 2098,
+   "price_display": "£2,098 pcm",
    "beds": 2,
    "type": "Apartment",
-   "summary": "Oaks Estate Agents are delighted to present this well-proportioned two-bedroom apartment at Solar Court on Sydenham Road. With two double bedrooms, two bathrooms and an off-street parking space, the flat pairs a practical layout with a central Croydon location that works particularly well for com...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0e9fa3d45/96645726/0e9fa3d453df54530f18810a55254371_max_476x317.jpeg",
-   "agent": "Oaks Estate Agents, Croydon- Lettings",
-   "available": "2027-01-04",
-   "furnish": "Ask agent",
-   "parking": true,
-   "parking_note": "Yes",
+   "summary": "WiFi included | Residents' Gym | Concierge Service | Pet Friendly | Residents' App | Bike Storage | Communal Lounges | Parcel Lockers",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/db5c07f4e/96742053/db5c07f4ef8ab888bd534e49a0c131f0_max_476x317.png",
+   "agent": "Home Made, London",
+   "available": "2026-11-30",
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": false,
+   "parking_note": null,
    "commute": [
     {
      "name": "East Croydon",
@@ -46546,27 +46594,27 @@
       "southern",
       "thameslink"
      ],
-     "walk_min": 10,
+     "walk_min": 2,
      "train_min": 15,
-     "total_min": 25
+     "total_min": 17
     },
     {
      "name": "West Croydon",
      "lines": [
       "southern"
      ],
-     "walk_min": 9,
+     "walk_min": 12,
      "train_min": 19,
-     "total_min": 28
+     "total_min": 31
     }
    ],
-   "listed_at": "2026-12-21T18:42:09Z",
+   "listed_at": "2026-12-25T19:01:13Z",
    "update_reason": "new",
    "borderline": [
-    "Furnishing not stated"
+    "Furnished or unfurnished"
    ],
    "stretch": false,
-   "first_seen": "2026-12-21T21:48:29+00:00",
+   "first_seen": "2026-12-25T19:25:56+00:00",
    "status": "active"
   },
   {
@@ -46609,54 +46657,6 @@
     }
    ],
    "listed_at": "2026-12-25T19:01:17Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-25T19:25:56+00:00",
-   "status": "active"
-  },
-  {
-   "id": "rm-96742053",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96742053",
-   "address": "The Blossoms, Cherry Orchard Rd, CR0 6GE",
-   "lat": 51.37619,
-   "lon": -0.09172,
-   "price_pcm": 2098,
-   "price_display": "£2,098 pcm",
-   "beds": 2,
-   "type": "Apartment",
-   "summary": "WiFi included | Residents' Gym | Concierge Service | Pet Friendly | Residents' App | Bike Storage | Communal Lounges | Parcel Lockers",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/db5c07f4e/96742053/db5c07f4ef8ab888bd534e49a0c131f0_max_476x317.png",
-   "agent": "Home Made, London",
-   "available": "2026-11-30",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 2,
-     "train_min": 15,
-     "total_min": 17
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 12,
-     "train_min": 19,
-     "total_min": 31
-    }
-   ],
-   "listed_at": "2026-12-25T19:01:13Z",
    "update_reason": "new",
    "borderline": [
     "Furnished or unfurnished"
@@ -47527,6 +47527,54 @@
    "status": "active"
   },
   {
+   "id": "rm-96645726",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96645726",
+   "address": "Sydenham Road, Croydon",
+   "lat": 51.380977,
+   "lon": -0.095212,
+   "price_pcm": 1800,
+   "price_display": "£1,800 pcm",
+   "beds": 2,
+   "type": "Apartment",
+   "summary": "Oaks Estate Agents are delighted to present this well-proportioned two-bedroom apartment at Solar Court on Sydenham Road. With two double bedrooms, two bathrooms and an off-street parking space, the flat pairs a practical layout with a central Croydon location that works particularly well for com...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0e9fa3d45/96645726/0e9fa3d453df54530f18810a55254371_max_476x317.jpeg",
+   "agent": "Oaks Estate Agents, Croydon- Lettings",
+   "available": "2027-01-04",
+   "furnish": "Ask agent",
+   "parking": true,
+   "parking_note": "Yes",
+   "commute": [
+    {
+     "name": "East Croydon",
+     "lines": [
+      "southern",
+      "thameslink"
+     ],
+     "walk_min": 10,
+     "train_min": 15,
+     "total_min": 25
+    },
+    {
+     "name": "West Croydon",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 9,
+     "train_min": 19,
+     "total_min": 28
+    }
+   ],
+   "listed_at": "2026-12-21T18:42:09Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnishing not stated"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-21T21:48:29+00:00",
+   "status": "active"
+  },
+  {
    "id": "rm-94363206",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/94363206",
@@ -48194,7 +48242,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set on the 3rd floor of a secure tower block, this spacious 2 bedroom apartment offers an open plan living space with sleek contemporary kitchen, an excellent office space and benefits an Ensuite main bedroom.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2676968a0/95891973/2676968a0bd31f7469c7a99ec5e1cc5a_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8c523ea40/95891973/8c523ea406db72d7d94bc160ed872b24_max_476x317.jpeg",
    "agent": "Foxtons, Croydon",
    "available": null,
    "furnish": "Part furnished",
@@ -49550,6 +49598,54 @@
    "status": "active"
   },
   {
+   "id": "rm-96792543",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96792543",
+   "address": "North End, Croydon, CR0",
+   "lat": 51.377945,
+   "lon": -0.102331,
+   "price_pcm": 1150,
+   "price_display": "£1,150 pcm",
+   "beds": 0,
+   "type": "Studio",
+   "summary": "We are excited to present this newly refurbished studio apartment, which is both spacious and cozy, making it an ideal retreat for your stay. Conveniently located just minutes away from the Centr... ** Property Reference: 3134131 **",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9435ea216/96792543/9435ea2167b85720375c39940f206b15_max_476x317.jpeg",
+   "agent": "OpenRent, London",
+   "available": "2026-12-05",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "West Croydon",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 1,
+     "train_min": 19,
+     "total_min": 20
+    },
+    {
+     "name": "East Croydon",
+     "lines": [
+      "southern",
+      "thameslink"
+     ],
+     "walk_min": 11,
+     "train_min": 15,
+     "total_min": 26
+    }
+   ],
+   "listed_at": "2026-12-26T18:02:23Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Studio"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-26T18:17:45+00:00",
+   "status": "active"
+  },
+  {
    "id": "rm-96126102",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96126102",
@@ -50870,7 +50966,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "LONG LET. Situated in the heart of Croydon, moments from East Croydon station, this luxury 2 bedroom apartment boasts high specification interiors with a modern open-plan living space and access to amazing communal roof terrace.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f087821e5/94215690/f087821e54a1851279c07cb84a8614c3_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f456b4da7/94215690/f456b4da717065593a4d9b7493756af8_max_476x317.jpeg",
    "agent": "Foxtons, Croydon",
    "available": null,
    "furnish": "Furnished",
@@ -51049,45 +51145,6 @@
    "status": "active"
   },
   {
-   "id": "rm-92190117",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/92190117",
-   "address": "Grafton Quarter, Croydon CR0",
-   "lat": 51.37774,
-   "lon": -0.11181,
-   "price_pcm": 2150,
-   "price_display": "£2,150 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "** Zero Deposit Guarantee Available ** Stunning 2 bedroom 2 bathroom new build witha balcony and parking available now!",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c7e9a3ff7/92190117/c7e9a3ff7b2fd3e077100eecbb8dac12_max_476x317.jpeg",
-   "agent": "Bairstow Eves Lettings, Croydon",
-   "available": "2026-12-28",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 10,
-     "train_min": 19,
-     "total_min": 29
-    }
-   ],
-   "listed_at": "2026-08-19T22:03:05Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "active",
-   "previous_price": 2100
-  },
-  {
    "id": "rm-95869407",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95869407",
@@ -51162,6 +51219,45 @@
    "stretch": false,
    "first_seen": "2026-12-13T19:30:26+00:00",
    "status": "active"
+  },
+  {
+   "id": "rm-92190117",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/92190117",
+   "address": "Grafton Quarter, Croydon CR0",
+   "lat": 51.37774,
+   "lon": -0.11181,
+   "price_pcm": 2150,
+   "price_display": "£2,150 pcm",
+   "beds": 2,
+   "type": "Flat",
+   "summary": "** Zero Deposit Guarantee Available ** Stunning 2 bedroom 2 bathroom new build witha balcony and parking available now!",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c7e9a3ff7/92190117/c7e9a3ff7b2fd3e077100eecbb8dac12_max_476x317.jpeg",
+   "agent": "Bairstow Eves Lettings, Croydon",
+   "available": "2026-12-28",
+   "furnish": "Furnished or unfurnished, landlord is flexible",
+   "parking": true,
+   "parking_note": "Yes",
+   "commute": [
+    {
+     "name": "West Croydon",
+     "lines": [
+      "southern"
+     ],
+     "walk_min": 10,
+     "train_min": 19,
+     "total_min": 29
+    }
+   ],
+   "listed_at": "2026-08-19T22:03:05Z",
+   "update_reason": "new",
+   "borderline": [
+    "Furnished or unfurnished"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-13T19:30:26+00:00",
+   "status": "active",
+   "previous_price": 2100
   },
   {
    "id": "rm-174168299",
@@ -52022,6 +52118,45 @@
    "status": "active"
   },
   {
+   "id": "rm-96653622",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96653622",
+   "address": "Canada Gardens, Wembley Park | London HA9",
+   "lat": 51.55804,
+   "lon": -0.276499,
+   "price_pcm": 1984,
+   "price_display": "£1,984 pcm",
+   "beds": 0,
+   "type": "Apartment",
+   "summary": "16% OFF. Don’t miss out! An urban oasis in the heart of Wembley Park, Canada Gardens offers a refreshing take on city living. Combining the warmth of homely interiors with sleek contemporary design, it’s the ideal setting for those seeking a slower, more balanced lifestyle - without compromising ...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22d7afcbd/96653622/22d7afcbdd90e711f7089d474a02ec77_max_476x317.jpeg",
+   "agent": "Flagstones Property Group, London",
+   "available": null,
+   "furnish": "Furnished",
+   "parking": true,
+   "parking_note": "…lose to supermarket Pet-friendly Secure underground parking and bicycle storage Work from home loun…",
+   "commute": [
+    {
+     "name": "Wembley Park",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 9,
+     "train_min": 30,
+     "total_min": 39
+    }
+   ],
+   "listed_at": "2026-12-22T09:59:46Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Move-in date: ask agent"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-22T14:48:07+00:00",
+   "status": "active"
+  },
+  {
    "id": "rm-96786546",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96786546",
@@ -52618,6 +52753,45 @@
    "status": "active"
   },
   {
+   "id": "rm-96153429",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96153429",
+   "address": "2 Stadium Way Wembley HA9",
+   "lat": 51.55624,
+   "lon": -0.28502,
+   "price_pcm": 1310,
+   "price_display": "£1,310 pcm",
+   "beds": 0,
+   "type": "Flat",
+   "summary": "Stunning high-end studio apartments offering a LUXURY lounge bar, WATER FEATURE, BBQ, marble countertops and events space.",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/35ddee6bc/96153429/35ddee6bceb3df693d6aa25b84e0171c_max_476x317.jpeg",
+   "agent": "Savills Lettings, Dandi Wembley",
+   "available": "2026-11-07",
+   "furnish": "Furnished",
+   "parking": false,
+   "parking_note": null,
+   "commute": [
+    {
+     "name": "Wembley Park",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 14,
+     "train_min": 30,
+     "total_min": 44
+    }
+   ],
+   "listed_at": "2026-12-04T13:45:25Z",
+   "update_reason": "price_reduced",
+   "borderline": [
+    "Studio"
+   ],
+   "stretch": false,
+   "first_seen": "2026-12-12T18:21:20+00:00",
+   "status": "active",
+   "previous_price": 1365
+  },
+  {
    "id": "rm-96675936",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96675936",
@@ -52733,45 +52907,6 @@
    "previous_price": 1318
   },
   {
-   "id": "rm-96153429",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96153429",
-   "address": "2 Stadium Way Wembley HA9",
-   "lat": 51.55624,
-   "lon": -0.28502,
-   "price_pcm": 1310,
-   "price_display": "£1,310 pcm",
-   "beds": 0,
-   "type": "Flat",
-   "summary": "Stunning high-end studio apartments offering a LUXURY lounge bar, WATER FEATURE, BBQ, marble countertops and events space.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/35ddee6bc/96153429/35ddee6bceb3df693d6aa25b84e0171c_max_476x317.jpeg",
-   "agent": "Savills Lettings, Dandi Wembley",
-   "available": "2026-11-07",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 14,
-     "train_min": 30,
-     "total_min": 44
-    }
-   ],
-   "listed_at": "2026-12-04T13:45:25Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "active",
-   "previous_price": 1365
-  },
-  {
    "id": "rm-96663264",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96663264",
@@ -52803,45 +52938,6 @@
    "listed_at": "2026-12-22T13:47:34Z",
    "update_reason": "new",
    "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "active"
-  },
-  {
-   "id": "rm-96653622",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96653622",
-   "address": "Canada Gardens, Wembley Park | London HA9",
-   "lat": 51.55804,
-   "lon": -0.276499,
-   "price_pcm": 1984,
-   "price_display": "£1,984 pcm",
-   "beds": 0,
-   "type": "Apartment",
-   "summary": "16% OFF. Don’t miss out! An urban oasis in the heart of Wembley Park, Canada Gardens offers a refreshing take on city living. Combining the warmth of homely interiors with sleek contemporary design, it’s the ideal setting for those seeking a slower, more balanced lifestyle - without compromising ...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22d7afcbd/96653622/22d7afcbdd90e711f7089d474a02ec77_max_476x317.jpeg",
-   "agent": "Flagstones Property Group, London",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": true,
-   "parking_note": "…lose to supermarket Pet-friendly Secure underground parking and bicycle storage Work from home loun…",
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 9,
-     "train_min": 30,
-     "total_min": 39
-    }
-   ],
-   "listed_at": "2026-12-22T09:59:46Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Move-in date: ask agent"
-   ],
    "stretch": false,
    "first_seen": "2026-12-22T14:48:07+00:00",
    "status": "active"
@@ -53001,45 +53097,6 @@
    "status": "active"
   },
   {
-   "id": "rm-96617280",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96617280",
-   "address": "SOLAR, 3 Marley Street, London HA9",
-   "lat": 51.559417,
-   "lon": -0.279357,
-   "price_pcm": 2032,
-   "price_display": "£2,032 pcm",
-   "beds": 0,
-   "type": "Apartment",
-   "summary": "12% OFF. Don’t miss out! Solar is designed to celebrate light and space. This apartment features a private balcony or terrace and showcases modernist interiors with warm, earthy tones and luxurious finishes throughout! Residents benefit from 24/7 on-site support and concierge services, a...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b0b4215ff/96617280/b0b4215ff4fd77b2b28df226944f22fe_max_476x317.png",
-   "agent": "Flagstones Property Group, London",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": true,
-   "parking_note": "Private",
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 7,
-     "train_min": 30,
-     "total_min": 37
-    }
-   ],
-   "listed_at": "2026-12-20T15:41:58Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Move-in date: ask agent"
-   ],
-   "stretch": true,
-   "first_seen": "2026-12-20T17:54:26+00:00",
-   "status": "active"
-  },
-  {
    "id": "rm-96617277",
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96617277",
@@ -53075,6 +53132,45 @@
     "Move-in date: ask agent"
    ],
    "stretch": false,
+   "first_seen": "2026-12-20T17:54:26+00:00",
+   "status": "active"
+  },
+  {
+   "id": "rm-96617280",
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96617280",
+   "address": "SOLAR, 3 Marley Street, London HA9",
+   "lat": 51.559417,
+   "lon": -0.279357,
+   "price_pcm": 2032,
+   "price_display": "£2,032 pcm",
+   "beds": 0,
+   "type": "Apartment",
+   "summary": "12% OFF. Don’t miss out! Solar is designed to celebrate light and space. This apartment features a private balcony or terrace and showcases modernist interiors with warm, earthy tones and luxurious finishes throughout! Residents benefit from 24/7 on-site support and concierge services, a...",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b0b4215ff/96617280/b0b4215ff4fd77b2b28df226944f22fe_max_476x317.png",
+   "agent": "Flagstones Property Group, London",
+   "available": null,
+   "furnish": "Furnished",
+   "parking": true,
+   "parking_note": "Private",
+   "commute": [
+    {
+     "name": "Wembley Park",
+     "lines": [
+      "jubilee"
+     ],
+     "walk_min": 7,
+     "train_min": 30,
+     "total_min": 37
+    }
+   ],
+   "listed_at": "2026-12-20T15:41:58Z",
+   "update_reason": "new",
+   "borderline": [
+    "Studio",
+    "Move-in date: ask agent"
+   ],
+   "stretch": true,
    "first_seen": "2026-12-20T17:54:26+00:00",
    "status": "active"
   },
@@ -54866,7 +54962,7 @@
    "beds": 2,
    "type": "Flat",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set on the 1st floor of a purpose built block, this fantastic 2 bedroom flat offers bright and spacious reception room, separate well-equipped kitchen, main bedroom with en-suite and an allocated parking space.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1cb8fba58/96561087/1cb8fba584628d083b4548b870ce43f8_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8ff2f7d1e/96561087/8ff2f7d1e9f48f31a5a66160ce3021db_max_476x317.jpeg",
    "agent": "Foxtons, Croydon",
    "available": null,
    "furnish": "Furnished or unfurnished, landlord is flexible",
@@ -59175,2295 +59271,6 @@
    "first_seen": "2026-12-12T18:21:20+00:00",
    "status": "gone",
    "gone_since": "2026-12-23T19:40:49+00:00"
-  },
-  {
-   "id": "rm-96171624",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96171624",
-   "address": "Brandon Street, Walworth, London, SE17",
-   "lat": 51.489662,
-   "lon": -0.091189,
-   "price_pcm": 1521,
-   "price_display": "£1,521 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "Brandon Street, SE17 Next Door Properties are delighted to present this modern onebedroom flat, situated in Marnock House on Brandon Street in Walworth. The property offers a spacious double bedroom, a separate reception room and a fully fitted kitchen. The modern bathroom f...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7488a40ec/96171624/7488a40ecd88cca08f8fb3fb3bb4531d_max_476x317.jpeg",
-   "agent": "Next Door Properties, London",
-   "available": "2026-12-12",
-   "furnish": "Part furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Elephant & Castle",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 13,
-     "train_min": 4,
-     "total_min": 17
-    }
-   ],
-   "listed_at": "2026-12-05T00:39:06Z",
-   "update_reason": "new",
-   "borderline": [
-    "Part furnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:13:55+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95401368",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95401368",
-   "address": "Maltby Street, Bermondsey",
-   "lat": 51.498452,
-   "lon": -0.076196,
-   "price_pcm": 2200,
-   "price_display": "£2,200 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "A recently redecorated two bedroom property located on the second floor on Maltby House. Comprising of a semi open plan reception room, two double bedrooms, one bathroom and is offered furnished.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b688006be/95401368/b688006bed187dce65434c46d3d38ffd_max_476x317.jpeg",
-   "agent": "Marsh & Parsons, London Bridge",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Bermondsey",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 13,
-     "train_min": 3,
-     "total_min": 16
-    }
-   ],
-   "listed_at": "2026-11-12T11:43:27Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95413704",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95413704",
-   "address": "Lant Street, Borough, London",
-   "lat": 51.501193,
-   "lon": -0.095829,
-   "price_pcm": 2100,
-   "price_display": "£2,100 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "A BRIGHT AND AIRY, FURNISHED ONE BEDROOM APARTMENT, SITUATED ON THE THIRD FLOOR OF THIS CONTEMPORARY DEVELOPMENT.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/13c62810e/95413704/13c62810e484414f8734eef0bd803f3d_max_476x317.jpeg",
-   "agent": "Murray & Currie, Edinburgh",
-   "available": "2027-01-06",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Borough",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 3,
-     "train_min": 2,
-     "total_min": 5
-    },
-    {
-     "name": "Southwark",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 12,
-     "train_min": 2,
-     "total_min": 14
-    },
-    {
-     "name": "Elephant & Castle",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 13,
-     "train_min": 4,
-     "total_min": 17
-    },
-    {
-     "name": "Waterloo East",
-     "lines": [
-      "southeastern"
-     ],
-     "walk_min": 15,
-     "train_min": 5,
-     "total_min": 20
-    }
-   ],
-   "listed_at": "2026-11-12T15:01:24Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": true,
-   "first_seen": "2026-12-12T18:13:55+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96170592",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96170592",
-   "address": "Winter Lodge, London, SE16",
-   "lat": 51.48669,
-   "lon": -0.065271,
-   "price_pcm": 2100,
-   "price_display": "£2,100 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "A stunning, recently refurbished two bedroom apartment conveniently located short walk to South Bermondsey station. Property was recently refurbished throughout, features airy reception room and o... ** Property Reference: 3126813 **",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/793544a52/96170592/793544a5248c26aafd0ace0355ce3104_max_476x317.jpeg",
-   "agent": "OpenRent, London",
-   "available": "2027-01-02",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": true,
-   "parking_note": "Private",
-   "commute": [
-    {
-     "name": "South Bermondsey",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 12,
-     "train_min": 5,
-     "total_min": 17
-    }
-   ],
-   "listed_at": "2026-12-04T21:11:46Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96377856",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96377856",
-   "address": "Melville Court, SE8, London",
-   "lat": 51.49045,
-   "lon": -0.04248,
-   "price_pcm": 1450,
-   "price_display": "£1,450 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Well located studio apartment situated in the popular Melville Court development near the amenities of Lower Road. Ideally positioned close to both Surrey Quays and Canada Water stations, residents can enjoy easy access to Canary Wharf, London Bridge and beyond.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/be2da3d6d/96377856/be2da3d6d35d971eeb08990c537b0d2e_max_476x317.jpeg",
-   "agent": "Living in London, Canada Water Tube Station",
-   "available": null,
-   "furnish": "Furnished (per description)",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "South Bermondsey",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 14,
-     "train_min": 5,
-     "total_min": 19
-    },
-    {
-     "name": "Canada Water",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 15,
-     "train_min": 4,
-     "total_min": 19
-    }
-   ],
-   "listed_at": "2026-12-11T15:59:47Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95396817",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95396817",
-   "address": "Raul Road, Peckham Rye, London, SE15",
-   "lat": 51.47162,
-   "lon": -0.06748,
-   "price_pcm": 1950,
-   "price_display": "£1,950 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Set on the 1st floor, this 2 bedroom flat boasts well arranged interiors including a large reception room, a smart kitchen and 2 lovely double bedrooms.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a35070c16/95396817/a35070c1684a6aea6083a7db24a59d7c_max_476x317.jpeg",
-   "agent": "Foxtons, Peckham",
-   "available": null,
-   "furnish": "Part furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Peckham Rye",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 3,
-     "train_min": 11,
-     "total_min": 14
-    },
-    {
-     "name": "Queens Road Peckham",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 11,
-     "train_min": 9,
-     "total_min": 20
-    }
-   ],
-   "listed_at": "2026-11-12T10:35:41Z",
-   "update_reason": "new",
-   "borderline": [
-    "Part furnished",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96579735",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96579735",
-   "address": "Blackwall Way, BLACKWALL, E14",
-   "lat": 51.509848,
-   "lon": -0.000375,
-   "price_pcm": 1850,
-   "price_display": "£1,850 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Modern 1 double bedroom 11th floor flat with private balcony, 24hr concierge and on-site gym. Electricity, heating and hot water included. Fully furnished. Available Now",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e27a5034f/96579735/e27a5034f696dc8d5c11ef33abc6190e_max_476x317.jpeg",
-   "agent": "DABORACONWAY, Wanstead",
-   "available": "2026-12-14",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Canning Town",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 11,
-     "train_min": 12,
-     "total_min": 23
-    }
-   ],
-   "listed_at": "2026-12-18T09:56:44Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-18T13:38:49+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95810655",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95810655",
-   "address": "Cassilis Road, Canary Wharf",
-   "lat": 51.498034,
-   "lon": -0.021323,
-   "price_pcm": 2000,
-   "price_display": "£2,000 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Recently refurbished one bedroom, one bathroom apartment in the Canary Central development. The apartment is furnished with an open plan kitchen, integrated appliances, which leads into a large and bright living room and a west facing balcony. The bedroom has ample storage and comes with a fitted...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/68247de79/95810655/68247de79387fd621a8d6bf8e477bbc3_max_476x317.jpeg",
-   "agent": "Life Residential, Canary Wharf Office",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Canary Wharf",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 10,
-     "train_min": 7,
-     "total_min": 17
-    }
-   ],
-   "listed_at": "2026-11-24T15:57:59Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95358696",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95358696",
-   "address": "Denison House, Canary Wharf",
-   "lat": 51.49786,
-   "lon": -0.020623,
-   "price_pcm": 2000,
-   "price_display": "£2,000 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "One bedroom, one-bathroom apartment with a private balcony off from the open plan living room and kitchen. Residents have access to a 24hr on-site concierge and gym.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/46cad367f/95358696/46cad367f3976a38763664f802cf1f3c_max_476x317.jpeg",
-   "agent": "Life Residential, Canary Wharf Office",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Canary Wharf",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 10,
-     "train_min": 7,
-     "total_min": 17
-    }
-   ],
-   "listed_at": "2026-11-11T12:15:08Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95057352",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95057352",
-   "address": "Cassilis Road, Canary Wharf",
-   "lat": 51.498179,
-   "lon": -0.022125,
-   "price_pcm": 1950,
-   "price_display": "£1,950 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Spacious one bedroom apartment in Canary Central with a south-facing living room, gym, pool, concierge, and close transport links.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/00c139dfa/95057352/00c139dfa33819ea8d22830f6df710a0_max_476x317.jpeg",
-   "agent": "Life Residential, Canary Wharf Office",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Canary Wharf",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 10,
-     "train_min": 7,
-     "total_min": 17
-    }
-   ],
-   "listed_at": "2026-11-03T13:49:21Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-94453284",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/94453284",
-   "address": "Fairmont Avenue, Canary Wharf",
-   "lat": 51.506979,
-   "lon": -0.004737,
-   "price_pcm": 1900,
-   "price_display": "£1,900 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "A well presented studio suite on the 4th floor of this popular riverside development. This bright apartment offers a separate sleeping area, ample storage and access to communal leisure facilities.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/54549faad/94453284/54549faad81aa8f18fc8de37b7189d47_max_476x317.jpeg",
-   "agent": "Dexters, Canary Wharf",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "North Greenwich",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 15,
-     "train_min": 9,
-     "total_min": 24
-    }
-   ],
-   "listed_at": "2026-10-19T11:06:40Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96270636",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96270636",
-   "address": "Marischall Road, Lewisham, London",
-   "lat": 51.462341,
-   "lon": -0.007822,
-   "price_pcm": 900,
-   "price_display": "£900 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Charming Studio Flat in a central location. This refurbished studio is perfect for a single individual or a couple looking for a cosy living space. The flat boasts a convenient location, with the train station just a short distance away, making commuting a breeze. The open-plan layout of the stud...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b240761c/96270636/8b240761c3017f492fd8de61c69e1f03_max_476x317.jpeg",
-   "agent": "Rainbow Reid, Willesden Green",
-   "available": "2026-09-23",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Lewisham",
-     "lines": [
-      "southeastern"
-     ],
-     "walk_min": 9,
-     "train_min": 10,
-     "total_min": 19
-    }
-   ],
-   "listed_at": "2026-12-08T16:48:08Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96660831",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96660831",
-   "address": "Englewood Road, SW12",
-   "lat": 51.451891,
-   "lon": -0.142876,
-   "price_pcm": 1500,
-   "price_display": "£1,500 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "A well-presented one bedroom flat set on the top floor of a Victorian conversion, situated on a quiet, tree-lined one-way street close to Clapham South. Finished to a good standard throughout and offered furnished, the property provides comfortable accommodation ideally suited to a sin...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6a2d890ac/96660831/6a2d890ace27b866fdeab0dbee2c1a99_max_476x317.jpeg",
-   "agent": "Wilfords London, Clapham",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Clapham South",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 5,
-     "train_min": 17,
-     "total_min": 22
-    }
-   ],
-   "listed_at": "2026-12-22T12:33:57Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-22T19:59:41+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96616680",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96616680",
-   "address": "Fizzy East16 A - 7 Silvertown Way, London E16 1DL",
-   "lat": 51.513171,
-   "lon": 0.009659,
-   "price_pcm": 2025,
-   "price_display": "£2,025 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "*BOOK A TOUR FOR SPECIAL OFFERS!* Fizzy East16 offers modern, pet-friendly rental apartments in the heart of Canning Town, designed for comfort, convenience and community living. With open-plan layouts, private balconies and access to premium resident amenities, all just 5 minutes from Canning To...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c7e3550e4/96616680/c7e3550e45a45ca27b14eccd8b8cfb78_max_476x317.jpeg",
-   "agent": "Fizzy Living, East 16",
-   "available": "2027-01-07",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Canning Town",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 12,
-     "total_min": 14
-    }
-   ],
-   "listed_at": "2026-12-20T14:02:04Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": true,
-   "first_seen": "2026-12-20T17:54:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96616683",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96616683",
-   "address": "Fizzy East16 A - 7 Silvertown Way, London E16 1DL",
-   "lat": 51.513171,
-   "lon": 0.009659,
-   "price_pcm": 2075,
-   "price_display": "£2,075 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Fizzy East16 offers modern, pet-friendly rental apartments in the heart of Canning Town, designed for comfort, convenience and community living. With open-plan layouts, private balconies and access to premium resident amenities, all just 5 minutes from Canning Town station with fast links to Cana...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e5f15671f/96616683/e5f15671f34fcc2935f617147b90d8da_max_476x317.jpeg",
-   "agent": "Fizzy Living, East 16",
-   "available": "2027-01-07",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Canning Town",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 12,
-     "total_min": 14
-    }
-   ],
-   "listed_at": "2026-12-20T14:02:06Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": true,
-   "first_seen": "2026-12-20T17:54:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96622908",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96622908",
-   "address": "Purcell Apartments, Chandlers Avenue, London",
-   "lat": 51.49764,
-   "lon": 0.01056,
-   "price_pcm": 2050,
-   "price_display": "£2,050 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Contemporary studio apartment at Purcell Apartment. Featuring an open-plan living, sleeping and dining area, fitted kitchen and separate bathroom. Conveniently located close to local amenities, shops, cafés and transport links to Canary Wharf and Central London.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/11d5e6f02/96622908/11d5e6f028c8879456165b7a3b16b46b_max_476x317.jpeg",
-   "agent": "CELESTIAL GLOBE NORTH LONDON LTD, London",
-   "available": "2026-12-31",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "North Greenwich",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 8,
-     "train_min": 9,
-     "total_min": 17
-    }
-   ],
-   "listed_at": "2026-12-21T10:02:45Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": true,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96208737",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96208737",
-   "address": "Lidyard Road, London, N19",
-   "lat": 51.567878,
-   "lon": -0.1372,
-   "price_pcm": 1300,
-   "price_display": "£1,300 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "\"All bills included except internet\" This gorgeous studio flat is set within moments' walk to Archway Tube zone 2.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6fab205a1/96208737/6fab205a10f14ee6a5c2f5fe4f85fc40_max_476x317.jpeg",
-   "agent": "Stelfort, London",
-   "available": null,
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "Archway",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 5,
-     "train_min": 23,
-     "total_min": 28
-    }
-   ],
-   "listed_at": "2026-12-07T13:46:43Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Furnished or unfurnished",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96580941",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96580941",
-   "address": "Romford Road, Stratford, Newham, London",
-   "lat": 51.541214,
-   "lon": 0.004815,
-   "price_pcm": 1575,
-   "price_display": "£1,575 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "| Fully Furnished | Amazing Amenities Spaces | Private Gardens | Gated Community | Zone 2 Location | On-Site Management Team | Resident App",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b86cb16c/96580941/8b86cb16ca2e5b373fec250b6564bbeb_max_476x317.jpeg",
-   "agent": "City Living, Nationwide",
-   "available": null,
-   "furnish": "Furnished (per description)",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Stratford",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 9,
-     "train_min": 17,
-     "total_min": 26
-    }
-   ],
-   "listed_at": "2026-12-18T10:23:42Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Studio",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-18T13:38:49+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96582873",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96582873",
-   "address": "Maygrove Road, Camden, London",
-   "lat": 51.547724,
-   "lon": -0.196154,
-   "price_pcm": 2167,
-   "price_display": "£2,167 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "Woodhouse Estates are pleased to offer this two bedroom apartment situated in West Hampstead - Available now, offered furnished Council tax band C",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2cc9abaf2/96582873/2cc9abaf2ac5b2a28c35f6e4cb9a3197_max_476x317.jpeg",
-   "agent": "Woodhouse Estates, Friern Barnet",
-   "available": null,
-   "furnish": "Furnished (per description)",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "West Hampstead",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 6,
-     "train_min": 19,
-     "total_min": 25
-    },
-    {
-     "name": "Kilburn",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 9,
-     "train_min": 22,
-     "total_min": 31
-    }
-   ],
-   "listed_at": "2026-12-18T11:22:38Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-18T13:38:49+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96664668",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96664668",
-   "address": "Wallace Court, 288 Balham High Road, London, SW17",
-   "lat": 51.438179,
-   "lon": -0.157432,
-   "price_pcm": 1700,
-   "price_display": "£1,700 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "!!!!! No deposit option available !!! This property based in an attractive development is a real find and benefits from lots of natural light and offers an open-plan kitchen (featuring: electric hob, fridge/freezer and washing machine) / living room, a carpeted bedroom (with a lot of storage...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dcae2b805/96664668/dcae2b8055f5a47294bbab2a64fc9247_max_476x317.jpeg",
-   "agent": "Andrews Letting and Management, Balham",
-   "available": "2026-07-31",
-   "furnish": "Furnished",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "Tooting Bec",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 5,
-     "train_min": 20,
-     "total_min": 25
-    },
-    {
-     "name": "Balham",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 10,
-     "train_min": 18,
-     "total_min": 28
-    }
-   ],
-   "listed_at": "2026-12-22T14:16:35Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-30893642",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/30893642",
-   "address": "Balham High Road,London,SW17",
-   "lat": 51.43726,
-   "lon": -0.15698,
-   "price_pcm": 1500,
-   "price_display": "£1,500 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "A superb 1 bedroom flat in sought after area. Within a small gated community. Fully fitted kitchen with modern stainless steel appliances. Spacious living room. Contemporary shower room with powershower. Wooden flooring throughout. Close to Balham & Tooting Bec Tube and Balham Mainline.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/62a2e21d1/30893642/62a2e21d1f658381a936f3245e81faeb_max_476x317.jpeg",
-   "agent": "Aynsley Property Services Ltd, Sutton",
-   "available": "2026-11-03",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Tooting Bec",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 4,
-     "train_min": 20,
-     "total_min": 24
-    },
-    {
-     "name": "Balham",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 11,
-     "train_min": 18,
-     "total_min": 29
-    }
-   ],
-   "listed_at": "2010-08-23T15:43:32Z",
-   "update_reason": "price_reduced",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96168153",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96168153",
-   "address": "Byne Road SE26 5JG",
-   "lat": 51.42284,
-   "lon": -0.05443,
-   "price_pcm": 1100,
-   "price_display": "£1,100 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "** Zero Deposit Guarantee Available ** One Bedroom Apartment | Conservatory | Open Plan Living | Shared Garden | Close to Station | Available mid/ end of January | EPC D",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4d73e6701/96168153/4d73e670167c258d55f15aaffdaf93a5_max_476x317.png",
-   "agent": "Mann Lettings, Sydenham",
-   "available": "2026-12-10",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Sydenham",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 8,
-     "train_min": 21,
-     "total_min": 29
-    },
-    {
-     "name": "Penge West",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 11,
-     "train_min": 21,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-04T17:59:45Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96338352",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96338352",
-   "address": "Trevelyan Road, London",
-   "lat": 51.42177,
-   "lon": -0.165351,
-   "price_pcm": 2100,
-   "price_display": "£2,100 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "A charming split-level two-bedroom flat set within a period conversion on a quiet residential road in Tooting. Arranged over the first and second floors, the property comprises a spacious reception, a modern fully fitted kitchen, communal gardens and excellent location.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/aad6bb9ef/96338352/aad6bb9ef47f4dd7adad3e10ee3923b9_max_476x317.jpeg",
-   "agent": "Marsh & Parsons, Tooting",
-   "available": null,
-   "furnish": "Ask agent",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Tooting Broadway",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 11,
-     "train_min": 22,
-     "total_min": 33
-    }
-   ],
-   "listed_at": "2026-12-10T15:01:24Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnishing not stated",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-94859568",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/94859568",
-   "address": "High Road, Stretham, London",
-   "lat": 51.43309,
-   "lon": -0.12807,
-   "price_pcm": 1700,
-   "price_display": "£1,700 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Nestled on the vibrant High Road in Streatham, London, this newly built flat offers a modern living experience in a bustling area. Completed in 2026, the property boasts a contemporary design that is both stylish and functional. The flat features a well-appointed reception room, perfect...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d44d7f063/94859568/d44d7f063002b158ead6c91a0ec44d28_max_476x317.jpeg",
-   "agent": "Lotus Living London Ltd, Rickmansworth",
-   "available": "2026-11-28",
-   "furnish": "Furnished (per description)",
-   "parking": true,
-   "parking_note": "Yes",
-   "commute": [
-    {
-     "name": "Streatham",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 25,
-     "total_min": 38
-    }
-   ],
-   "listed_at": "2026-10-29T17:49:17Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96104889",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96104889",
-   "address": "Anson Road, Brent, London",
-   "lat": 51.554272,
-   "lon": -0.215022,
-   "price_pcm": 1400,
-   "price_display": "£1,400 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Furnished Studio | Anson Road, Willesden Green NW2 | £1,400 pcm | Available Now | Some Bills Included",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/329671a45/96104889/329671a45cb40df33666cc3836ef6472_max_476x317.jpeg",
-   "agent": "Abbeylord Properties, London",
-   "available": "2026-12-03",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Willesden Green",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 11,
-     "train_min": 24,
-     "total_min": 35
-    }
-   ],
-   "listed_at": "2026-12-03T09:48:47Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "previous_price": 1325,
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95002905",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95002905",
-   "address": "Park Avenue, London",
-   "lat": 51.54833,
-   "lon": -0.22692,
-   "price_pcm": 1400,
-   "price_display": "£1,400 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Furnished Loft Studio | Park Avenue, Willesden Green NW2 | £1,400 pcm | Available Now | Some Bills Included",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/991e0afb8/95002905/991e0afb878575818dbeb6b88261720a_max_476x317.jpeg",
-   "agent": "Abbeylord Properties, London",
-   "available": "2026-12-03",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Willesden Green",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 6,
-     "train_min": 24,
-     "total_min": 30
-    },
-    {
-     "name": "Dollis Hill",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 15,
-     "train_min": 26,
-     "total_min": 41
-    }
-   ],
-   "listed_at": "2026-11-02T12:05:02Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "previous_price": 1325,
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95983962",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95983962",
-   "address": "Cedar Road, Cricklewood",
-   "lat": 51.556404,
-   "lon": -0.220112,
-   "price_pcm": 1200,
-   "price_display": "£1,200 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Located on the top floor is this spacious and well presented studio room, available immediately and offered furnished. Cedar Road is ideally located providing easy access to Cricklewood & Willesden Greens vast array of shops, restaurants and travel facilities. Brent Cross shopping Centre...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cf7d6ecf7/95983962/cf7d6ecf7536ac49bbec286031498e51_max_476x317.jpeg",
-   "agent": "Daniels, Willesden Green",
-   "available": "2026-11-30",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Willesden Green",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 13,
-     "train_min": 24,
-     "total_min": 37
-    }
-   ],
-   "listed_at": "2026-11-30T16:42:39Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95572827",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95572827",
-   "address": "Le May Avenue, Lee",
-   "lat": 51.432742,
-   "lon": 0.023622,
-   "price_pcm": 1600,
-   "price_display": "£1,600 pcm",
-   "beds": 2,
-   "type": "Flat",
-   "summary": "No summary available.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b15b5b8de/95572827/b15b5b8deb669995bb0d6d126b09747d_max_476x317.jpeg",
-   "agent": "Dexters, Lee",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Grove Park",
-     "lines": [
-      "southeastern"
-     ],
-     "walk_min": 4,
-     "train_min": 18,
-     "total_min": 22
-    }
-   ],
-   "listed_at": "2026-11-17T14:56:25Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96259230",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96259230",
-   "address": "Deer Park Road, Merton Abbey Mills, Wimbledon, SW19",
-   "lat": 51.40858,
-   "lon": -0.18768,
-   "price_pcm": 1250,
-   "price_display": "£1,250 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Conveniently located for Morden Road tram stop, this fantastic studio room offers stylish modern living space with an open-plan kitchen.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1488c28ca/96259230/1488c28caff29755eb680014d6f05458_max_476x317.jpeg",
-   "agent": "Foxtons, Wimbledon",
-   "available": null,
-   "furnish": "Part furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "South Wimbledon",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 13,
-     "train_min": 26,
-     "total_min": 39
-    },
-    {
-     "name": "Morden",
-     "lines": [
-      "northern"
-     ],
-     "walk_min": 14,
-     "train_min": 28,
-     "total_min": 42
-    }
-   ],
-   "listed_at": "2026-12-08T14:31:35Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Part furnished",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-92538537",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/92538537",
-   "address": "Ilex Road, Willesden, NW10",
-   "lat": 51.54836,
-   "lon": -0.24682,
-   "price_pcm": 1650,
-   "price_display": "£1,650 pcm",
-   "beds": 1,
-   "type": "Ground Flat",
-   "summary": "Empire Estates are pleased to present this newly refurbished ground floor flat. The property boasts a large double bedroom, separate reception room, modern bathroom and fully fitted kitchen. Additional features include private patio garden, gas central heating and double glazing. This property is...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5799184fb/92538537/5799184fb389cb7be693d98b8e2a328c_max_476x317.jpeg",
-   "agent": "Empire Estates, North West London",
-   "available": "2026-08-29",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Dollis Hill",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 10,
-     "train_min": 26,
-     "total_min": 36
-    },
-    {
-     "name": "Neasden",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 10,
-     "train_min": 28,
-     "total_min": 38
-    }
-   ],
-   "listed_at": "2026-08-29T10:49:48Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96633897",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96633897",
-   "address": "Cicely Barker House, Watteau Square, Croydon",
-   "lat": 51.377941,
-   "lon": -0.112092,
-   "price_pcm": 2150,
-   "price_display": "£2,150 pcm",
-   "beds": 2,
-   "type": "Apartment",
-   "summary": "ONE MONTH'S RENT FREE | Located in the heart of Croydon | 12 min walk to West Croydon Overground Station | Communal Green Spaces | Onsite Team and Maintenance | Resident App & Events | Modern Studios, Apartments & Townhouses",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2c7e5ded/96633897/a2c7e5ded3da1569c0faf95d6aad319e_max_476x317.jpeg",
-   "agent": "City Living, Nationwide",
-   "available": "2026-12-21",
-   "furnish": "Ask agent",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 10,
-     "train_min": 19,
-     "total_min": 29
-    }
-   ],
-   "listed_at": "2026-12-21T13:32:21Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnishing not stated"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96625704",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96625704",
-   "address": "Altura Building, College Road, Croydon",
-   "lat": 51.37379,
-   "lon": -0.093625,
-   "price_pcm": 1876,
-   "price_display": "£1,876 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "**Receive 8 weeks' rent free.** Modern studios and 1-bedroom apartments in a landmark tower opposite East Croydon Station, featuring premium resident amenities, co-working spaces and sky lounges. All inclusive rent price.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9256a5904/96625704/9256a59043ac8908c402e69ab4abc70b_max_476x317.jpeg",
-   "agent": "CompassRock International, Altura 50",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 3,
-     "train_min": 15,
-     "total_min": 18
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 19,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-21T10:57:09Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96625671",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96625671",
-   "address": "Altura Building, College Road, Croydon",
-   "lat": 51.37379,
-   "lon": -0.093625,
-   "price_pcm": 1657,
-   "price_display": "£1,657 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "**Receive 8 weeks' rent free.** Modern studios and 1-bedroom apartments in a landmark tower opposite East Croydon Station, featuring 30+ premium resident amenities, co-working spaces and sky lounges. All inclusive rent price.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce3b2b54f/96625671/ce3b2b54f6befa15f7878ceadeeacdab_max_476x317.jpeg",
-   "agent": "CompassRock International, Altura 50",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 3,
-     "train_min": 15,
-     "total_min": 18
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 19,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-21T10:56:15Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio",
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96625620",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96625620",
-   "address": "Altura Building, College Road, Croydon",
-   "lat": 51.37379,
-   "lon": -0.093625,
-   "price_pcm": 1507,
-   "price_display": "£1,507 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "**Receive 8 weeks' rent free.** Modern studios and 1-bedroom apartments in a landmark tower opposite East Croydon Station, featuring 30+ premium resident amenities, co-working spaces and sky lounges. All inclusive listed price.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c0fe6a556/96625620/c0fe6a556e0e2b5049186f3d3f21ff80_max_476x317.jpeg",
-   "agent": "CompassRock International, Altura 50",
-   "available": "2026-12-21",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 3,
-     "train_min": 15,
-     "total_min": 18
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 19,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-21T10:54:56Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96625584",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96625584",
-   "address": "Altura Building, College Road, Croydon",
-   "lat": 51.37379,
-   "lon": -0.093625,
-   "price_pcm": 1476,
-   "price_display": "£1,476 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "**Receive 8 weeks' rent free.** Modern studios and 1-bedroom apartments in a landmark tower opposite East Croydon Station, featuring premium resident amenities, co-working spaces and sky lounges",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f3508996a/96625584/f3508996af4c9e7d143ffe526408a57c_max_476x317.jpeg",
-   "agent": "CompassRock International, Altura 50",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 3,
-     "train_min": 15,
-     "total_min": 18
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 19,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-21T10:53:27Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96625524",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96625524",
-   "address": "Altura Building, College Road, Croydon",
-   "lat": 51.37379,
-   "lon": -0.093625,
-   "price_pcm": 1257,
-   "price_display": "£1,257 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "**Receive 8 weeks' rent free.** Modern studios and 1-bedroom apartments in a landmark tower opposite East Croydon Station, featuring 30+ premium resident amenities, co-working spaces and sky lounges.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61d34d48d/96625524/61d34d48dd6d9694b8a6a5359bb809ef_max_476x317.jpeg",
-   "agent": "CompassRock International, Altura 50",
-   "available": "2026-12-21",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 3,
-     "train_min": 15,
-     "total_min": 18
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 19,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-21T10:51:34Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96625440",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96625440",
-   "address": "Altura Building, College Road, Croydon",
-   "lat": 51.37379,
-   "lon": -0.093625,
-   "price_pcm": 1249,
-   "price_display": "£1,249 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "**Receive 8 weeks' rent free.** Modern studios and 1-bedroom apartments in a landmark tower opposite East Croydon Station, featuring 30+ premium resident amenities, co-working spaces and sky lounges.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/78e570c17/96625440/78e570c1768b6bddf94c65e879b55e6e_max_476x317.jpeg",
-   "agent": "CompassRock International, Altura 50",
-   "available": "2026-12-21",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 3,
-     "train_min": 15,
-     "total_min": 18
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 19,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-21T10:49:02Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96625164",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96625164",
-   "address": "Altura Building, College Road, Croydon",
-   "lat": 51.37379,
-   "lon": -0.093625,
-   "price_pcm": 1107,
-   "price_display": "£1,107 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "**Receive 8 weeks rent free.** Modern studios and 1-bedroom apartments in a landmark tower opposite East Croydon Station, featuring 30+ premium resident amenities, co-working spaces and sky lounges.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c0fe6a556/96625164/c0fe6a556e0e2b5049186f3d3f21ff80_max_476x317.jpeg",
-   "agent": "CompassRock International, Altura 50",
-   "available": "2026-12-21",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 3,
-     "train_min": 15,
-     "total_min": 18
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 13,
-     "train_min": 19,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-21T10:41:05Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T16:39:15+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96620007",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96620007",
-   "address": "The Blossoms, Cherry Orchard Rd, CR0 6GE",
-   "lat": 51.37619,
-   "lon": -0.09172,
-   "price_pcm": 2195,
-   "price_display": "£2,195 pcm",
-   "beds": 2,
-   "type": "Apartment",
-   "summary": "WiFi included | Residents' Gym | Concierge Service | Pet Friendly | Residents' App | Bike Storage | Communal Lounges | Parcel Lockers",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/411eb9ac9/96620007/411eb9ac95bc6c1265e00518b6173dd6_max_476x317.png",
-   "agent": "Home Made, London",
-   "available": "2026-11-30",
-   "furnish": "Furnished or unfurnished, landlord is flexible",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 2,
-     "train_min": 15,
-     "total_min": 17
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 12,
-     "train_min": 19,
-     "total_min": 31
-    }
-   ],
-   "listed_at": "2026-12-21T06:00:39Z",
-   "update_reason": "new",
-   "borderline": [
-    "Furnished or unfurnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-21T21:48:29+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96583776",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96583776",
-   "address": "London Road, Croydon",
-   "lat": 51.37966,
-   "lon": -0.10381,
-   "price_pcm": 1200,
-   "price_display": "£1,200 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "TOP OF THE PROPS! Lovely one bedroom flat in an ultra-convenient location close to the town centre and a choice of stations. Spacious living room, smart fitted kitchen, double bedroom, modern shower-room/wc, gas heating, double glazing - IDEAL FOR COMMUTERS, CALL US NOW!",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/958fe9747/96583776/958fe974757b7fc95e0a776afea8bfa5_max_476x317.jpeg",
-   "agent": "Martin & Co, Croydon",
-   "available": "2026-07-25",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 3,
-     "train_min": 19,
-     "total_min": 22
-    },
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 14,
-     "train_min": 15,
-     "total_min": 29
-    }
-   ],
-   "listed_at": "2026-12-18T11:23:03Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-18T13:38:49+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96448551",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96448551",
-   "address": "The Residences, Croydon CR0",
-   "lat": 51.37054,
-   "lon": -0.098948,
-   "price_pcm": 1330,
-   "price_display": "£1,330 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "Discover contemporary urban living at The Residence, a modern development ideally located in the vibrant heart of Croydon town centre. Residents benefit from an impressive range of on-site amenities, including a 24-hour concierge service, co-working space and roof terrace. A wide selecti...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/21e5cec65/96448551/21e5cec659f45e071ca4b3f791e08d12_max_476x317.jpeg",
-   "agent": "Flagstones Property Group, London",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 11,
-     "train_min": 15,
-     "total_min": 26
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 14,
-     "train_min": 19,
-     "total_min": 33
-    },
-    {
-     "name": "South Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 14,
-     "train_min": 19,
-     "total_min": 33
-    }
-   ],
-   "listed_at": "2026-12-14T15:40:07Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-15T03:12:32+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96448104",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96448104",
-   "address": "Edridge Rd, Croydon",
-   "lat": 51.37054,
-   "lon": -0.098948,
-   "price_pcm": 1700,
-   "price_display": "£1,700 pcm",
-   "beds": 2,
-   "type": "Apartment",
-   "summary": "Discover contemporary urban living at The Residence, a modern development ideally located in the vibrant heart of Croydon town centre. Residents benefit from an impressive range of on-site amenities, including a 24-hour concierge service, co-working space and roof terrace. A wide selecti...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1ef903de4/96448104/1ef903de45c606f81ee62a7d40481fc7_max_476x317.jpeg",
-   "agent": "Flagstones Property Group, London",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": true,
-   "parking_note": "Off street",
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 11,
-     "train_min": 15,
-     "total_min": 26
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 14,
-     "train_min": 19,
-     "total_min": 33
-    },
-    {
-     "name": "South Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 14,
-     "train_min": 19,
-     "total_min": 33
-    }
-   ],
-   "listed_at": "2026-12-14T15:32:24Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-15T03:12:32+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96417831",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96417831",
-   "address": "The Residences, Croydon CR0",
-   "lat": 51.37054,
-   "lon": -0.098948,
-   "price_pcm": 1330,
-   "price_display": "£1,330 pcm",
-   "beds": 1,
-   "type": "Apartment",
-   "summary": "Discover contemporary urban living at The Residence, a modern development ideally located in the vibrant heart of Croydon town centre. Residents benefit from an impressive range of on-site amenities, including a 24-hour concierge service, co-working space and roof terrace. A wide selecti...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9fdffc50f/96417831/9fdffc50fc2ff7988b010ce8411a086a_max_476x317.png",
-   "agent": "Flagstones Property Group, London",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "East Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 11,
-     "train_min": 15,
-     "total_min": 26
-    },
-    {
-     "name": "West Croydon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 14,
-     "train_min": 19,
-     "total_min": 33
-    },
-    {
-     "name": "South Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 14,
-     "train_min": 19,
-     "total_min": 33
-    }
-   ],
-   "listed_at": "2026-12-12T16:53:40Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95202021",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95202021",
-   "address": "Wandle Road, Croydon, CR0",
-   "lat": 51.362684,
-   "lon": -0.097953,
-   "price_pcm": 1750,
-   "price_display": "£1,750 pcm",
-   "beds": 2,
-   "type": "Apartment",
-   "summary": "No Deposit Option Available For Tenants. A fantastic two double bedroom apartment for rent on the sixth floor forming part of a popular modern development in the heart of Croydon. The bright accommodation comprises a spacious open-plan reception room/kitchen, double-bedroom ...",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/062a94295/95202021/062a94295f0fd215a886dcc492c061b1_max_476x317.jpeg",
-   "agent": "Stirling Ackroyd Lettings, Croydon - Lettings",
-   "available": "2026-12-14",
-   "furnish": "Part furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "South Croydon",
-     "lines": [
-      "southern",
-      "thameslink"
-     ],
-     "walk_min": 5,
-     "train_min": 19,
-     "total_min": 24
-    }
-   ],
-   "listed_at": "2026-11-06T13:56:25Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Part furnished"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-13T19:30:26+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96653421",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96653421",
-   "address": "Merevale House, Olympic Way, Wembley, Brent",
-   "lat": 51.562199,
-   "lon": -0.27916,
-   "price_pcm": 2045,
-   "price_display": "£2,045 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Co-working spaces - Members' lounge - Gym - Yoga studio - Cinema room - 2 minutes from Wembley Park Station - Modern on-site amenities - 24/7 security- A no deposit option is available, offering added flexibility.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/92f5d45fc/96653421/92f5d45fc3fbdaac8d1b558e18b02720_max_476x317.jpeg",
-   "agent": "Vonder, Vonder Wembley",
-   "available": "2026-12-22",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 30,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-22T09:55:30Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": true,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96653181",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96653181",
-   "address": "Merevale House, Olympic Way, Wembley, Brent",
-   "lat": 51.562199,
-   "lon": -0.27916,
-   "price_pcm": 1950,
-   "price_display": "£1,950 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Co-working spaces - Members' lounge - Gym - Yoga studio - Cinema room - 2 minutes from Wembley Park Station - Modern on-site amenities - 24/7 security- A no deposit option is available, offering added flexibility.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b1f78a68/96653181/5b1f78a685408193a42ac6a36d437493_max_476x317.png",
-   "agent": "Vonder, Vonder Wembley",
-   "available": "2026-12-22",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 30,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-22T09:49:17Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96653172",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96653172",
-   "address": "Merevale House, Olympic Way, Wembley, Brent",
-   "lat": 51.562199,
-   "lon": -0.27916,
-   "price_pcm": 1950,
-   "price_display": "£1,950 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Co-working spaces - Members' lounge - Gym - Yoga studio - Cinema room - 2 minutes from Wembley Park Station - Modern on-site amenities - 24/7 security- A no deposit option is available, offering added flexibility.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33e8079e3/96653172/33e8079e32dc2da18a35b79af2776a74_max_476x317.png",
-   "agent": "Vonder, Vonder Wembley",
-   "available": "2026-12-22",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 30,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-22T09:49:04Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96652875",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96652875",
-   "address": "Merevale House, Olympic Way, Wembley, Brent",
-   "lat": 51.562199,
-   "lon": -0.27916,
-   "price_pcm": 1895,
-   "price_display": "£1,895 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "Co-working spaces - Members' lounge - Gym - Yoga studio - Cinema room - 2 minutes from Wembley Park Station - Modern on-site amenities - 24/7 security- A no deposit option is available, offering added flexibility.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e5ef1eab7/96652875/e5ef1eab7fcc29badd5104e6a4f7d27a_max_476x317.jpeg",
-   "agent": "Vonder, Vonder Wembley",
-   "available": "2027-01-06",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 30,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-22T09:44:30Z",
-   "update_reason": "new",
-   "borderline": [],
-   "stretch": false,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96652809",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96652809",
-   "address": "Merevale House, Olympic Way, Wembley, Brent",
-   "lat": 51.562199,
-   "lon": -0.27916,
-   "price_pcm": 1785,
-   "price_display": "£1,785 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Co-working spaces - Members' lounge - Gym - Yoga studio - Cinema room - 2 minutes from Wembley Park Station - Modern on-site amenities - Excellent transport connections - 24/7 security- A no deposit option is available, offering added flexibility.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/69ab130e5/96652809/69ab130e53298a9f2b6a8d2f75aa4582_max_476x317.jpeg",
-   "agent": "Vonder, Vonder Wembley",
-   "available": "2026-12-22",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 30,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-22T09:43:34Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-96652788",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96652788",
-   "address": "Merevale House, Olympic Way, Wembley, Brent",
-   "lat": 51.562199,
-   "lon": -0.27916,
-   "price_pcm": 1650,
-   "price_display": "£1,650 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "Co-working spaces - Members' lounge - Gym - Yoga studio - Cinema room - 2 minutes from Wembley Park Station - Modern on-site amenities - Excellent transport connections - 24/7 security- A no deposit option is available, offering added flexibility.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af5aebee0/96652788/af5aebee0a09c221c35fc2ecf484f18b_max_476x317.jpeg",
-   "agent": "Vonder, Vonder Wembley",
-   "available": "2026-12-22",
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Wembley Park",
-     "lines": [
-      "jubilee"
-     ],
-     "walk_min": 2,
-     "train_min": 30,
-     "total_min": 32
-    }
-   ],
-   "listed_at": "2026-12-22T09:42:59Z",
-   "update_reason": "new",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-22T14:48:07+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95627928",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95627928",
-   "address": "Stafford Road, London, CR0",
-   "lat": 51.36373,
-   "lon": -0.119984,
-   "price_pcm": 1150,
-   "price_display": "£1,150 pcm",
-   "beds": 0,
-   "type": "Studio",
-   "summary": "***All Bills included*** Broadband, Electricity, Water, Council Tax are included. Bright and airy modern studio flat with access to Sunny Garden. It comes fully furnished with modern appliances,... ** Property Reference: 3066080 **",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/683085b91/95627928/683085b914ced27527cf9c6e50ba37ec_max_476x317.jpeg",
-   "agent": "OpenRent, London",
-   "available": "2026-11-20",
-   "furnish": "Furnished",
-   "parking": true,
-   "parking_note": "Private",
-   "commute": [
-    {
-     "name": "Waddon",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 7,
-     "train_min": 23,
-     "total_min": 30
-    }
-   ],
-   "listed_at": "2026-11-18T18:13:16Z",
-   "update_reason": "price_reduced",
-   "borderline": [
-    "Studio"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
-  },
-  {
-   "id": "rm-95988318",
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95988318",
-   "address": "Brighton Road, South Croydon, Croydon",
-   "lat": 51.352652,
-   "lon": -0.09804,
-   "price_pcm": 1400,
-   "price_display": "£1,400 pcm",
-   "beds": 1,
-   "type": "Flat",
-   "summary": "🏡 Well-maintained, Bright & Spacious 1-Bed Second Floor Flat on Brighton Road, CR2 📅 Available immediately | Ideal for professional singles, couples, or a small family of 3.",
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e552be8bb/95988318/e552be8bbf9824ec5d6d76eb152bb0c1_max_476x317.jpeg",
-   "agent": "SW16, Streatham",
-   "available": null,
-   "furnish": "Furnished",
-   "parking": false,
-   "parking_note": null,
-   "commute": [
-    {
-     "name": "Sanderstead",
-     "lines": [
-      "thameslink"
-     ],
-     "walk_min": 9,
-     "train_min": 22,
-     "total_min": 31
-    },
-    {
-     "name": "Purley Oaks",
-     "lines": [
-      "southern"
-     ],
-     "walk_min": 10,
-     "train_min": 25,
-     "total_min": 35
-    }
-   ],
-   "listed_at": "2026-11-30T18:30:12Z",
-   "update_reason": "new",
-   "borderline": [
-    "Move-in date: ask agent"
-   ],
-   "stretch": false,
-   "first_seen": "2026-12-12T18:21:20+00:00",
-   "status": "gone",
-   "gone_since": "2026-12-23T14:39:08+00:00"
   }
  ]
 }
